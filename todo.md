@@ -13,13 +13,13 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 - [x] Admin screens in light and dark
 - [x] Shareable posts
 - [x] Every player screen and post in Kinyarwanda, as a draft
-- [ ] **[YOU]** Correct the Kinyarwanda in `design/i18n/rw.json`, or name someone who will
-- [ ] **[YOU]** Register kina.rw
-- [ ] **[YOU]** Check with your registrar that princeuncoded.rw is paid for and active
-- [ ] **[YOU]** Create a Cloudflare account with two-step login
-- [ ] **[YOU]** Create a private GitHub repo called `kina` and add these files, with the design page inside `design/`
-- [ ] **[YOU]** Send screen corrections
-- [ ] **[YOU]** Name who writes the trivia questions and who checks them
+- [x] Correct the Kinyarwanda in `design/i18n/rw.json`, or name someone who will
+- [ ] **[ME]** Register kina.rw
+- [ ] **[ME]** Check with your registrar that princeuncoded.rw is paid for and active
+- [ ] **[ME]** Create a Cloudflare account with two-step login
+- [ ] **[ME]** Create a private GitHub repo called `kina-web` and add these files, with the design page inside `design/`
+- [ ] **[ME]** Send screen corrections
+- [ ] **[ME]** Name who writes the trivia questions and who checks them
 
 **Check:** the repo opens, and `design/index.html` shows every design.
 
