@@ -1,0 +1,252 @@
+[
+  {
+    "id": "ws-01",
+    "theme": "world_sport",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Association_football",
+    "text": {
+      "en": "How many players from one team are on a football pitch at kickoff?",
+      "rw": "Mu gutangira umukino w'umupira w'amaguru, ikipe imwe iba ifite abakinnyi bangahe ku kibuga?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "rw": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ]
+    }
+  },
+  {
+    "id": "ws-02",
+    "theme": "world_sport",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
+    "text": {
+      "en": "How many rings are on the Olympic flag?",
+      "rw": "Ku ibendera ry'Olempike hari impeta zingahe?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "rw": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "ws-03",
+    "theme": "world_sport",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "text": {
+      "en": "Which country has won the most FIFA World Cup titles?",
+      "rw": "Ni ikihe gihugu cyatsindiye ibikombe byinshi bya FIFA World Cup?"
+    },
+    "options": {
+      "en": [
+        "Germany",
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "rw": [
+        "Ubudage",
+        "Bresile",
+        "Ubutaliyani",
+        "Arijantina"
+      ]
+    }
+  },
+  {
+    "id": "ws-04",
+    "theme": "world_sport",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+    "text": {
+      "en": "In tennis, what are the four biggest tournaments called?",
+      "rw": "Mu mukino wa tenisi, amasiganwa manini ane yitwa ki?"
+    },
+    "options": {
+      "en": [
+        "Grand Slams",
+        "World Series",
+        "World Cups",
+        "Super Series"
+      ],
+      "rw": [
+        "Grand Slams",
+        "World Series",
+        "World Cups",
+        "Super Series"
+      ]
+    }
+  },
+  {
+    "id": "ws-05",
+    "theme": "world_sport",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "text": {
+      "en": "Which country won the 2022 FIFA World Cup in Qatar?",
+      "rw": "Ni ikihe gihugu cyatsindiye igikombe cy'isi cya FIFA 2022 i Qatar?"
+    },
+    "options": {
+      "en": [
+        "France",
+        "Argentina",
+        "Brazil",
+        "Morocco"
+      ],
+      "rw": [
+        "Ubufaransa",
+        "Arijantina",
+        "Bresile",
+        "Maroc"
+      ]
+    }
+  },
+  {
+    "id": "ws-06",
+    "theme": "world_sport",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Marathon",
+    "text": {
+      "en": "How long is an Olympic marathon?",
+      "rw": "Siganwa rya marato rya Olempike rifite uburebure bungana iki?"
+    },
+    "options": {
+      "en": [
+        "50 km",
+        "40 km",
+        "42.195 km",
+        "38.5 km"
+      ],
+      "rw": [
+        "50 km",
+        "40 km",
+        "42.195 km",
+        "38.5 km"
+      ]
+    }
+  },
+  {
+    "id": "ws-07",
+    "theme": "world_sport",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "text": {
+      "en": "Who won eight gold medals in swimming at the 2008 Beijing Games?",
+      "rw": "Ni nde watsindiye imidari umunani y'izahabu mu koga mu mikino ya Beijing 2008?"
+    },
+    "options": {
+      "en": [
+        "Ryan Lochte",
+        "Usain Bolt",
+        "Mark Spitz",
+        "Michael Phelps"
+      ],
+      "rw": [
+        "Ryan Lochte",
+        "Usain Bolt",
+        "Mark Spitz",
+        "Michael Phelps"
+      ]
+    }
+  },
+  {
+    "id": "ws-08",
+    "theme": "world_sport",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "text": {
+      "en": "The Tour de France is a famous race in which sport?",
+      "rw": "Tour de France ni isiganwa rizwi ry'umukino ki?"
+    },
+    "options": {
+      "en": [
+        "Rowing",
+        "Running",
+        "Motor racing",
+        "Cycling"
+      ],
+      "rw": [
+        "Kugenda mu bwato",
+        "Kwiruka",
+        "Siganwa ry'ibinyabiziga",
+        "Agare"
+      ]
+    }
+  },
+  {
+    "id": "ws-09",
+    "theme": "world_sport",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "text": {
+      "en": "Who holds the men's 100 m and 200 m world records set in 2009?",
+      "rw": "Ni nde mwiruka ufite rekodi y'isi mu kwiruka metero 100 na 200 yashyizweho mu 2009?"
+    },
+    "options": {
+      "en": [
+        "Carl Lewis",
+        "Usain Bolt",
+        "Jesse Owens",
+        "Noah Lyles"
+      ],
+      "rw": [
+        "Carl Lewis",
+        "Usain Bolt",
+        "Jesse Owens",
+        "Noah Lyles"
+      ]
+    }
+  },
+  {
+    "id": "ws-10",
+    "theme": "world_sport",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "text": {
+      "en": "Pelé won the FIFA World Cup three times with which national team?",
+      "rw": "Pelé yatsindiye igikombe cy'isi cya FIFA inshuro eshatu ari mu ikipe y'igihugu iyihe?"
+    },
+    "options": {
+      "en": [
+        "Argentina",
+        "Brazil",
+        "Portugal",
+        "Uruguay"
+      ],
+      "rw": [
+        "Arijantina",
+        "Bresile",
+        "Porutugali",
+        "Urugiwayi"
+      ]
+    }
+  }
+]

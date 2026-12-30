@@ -1,0 +1,252 @@
+[
+  {
+    "id": "afh-01",
+    "theme": "africa_history",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "text": {
+      "en": "Who became the first Black president of South Africa in 1994?",
+      "rw": "Ni nde wabaye perezida w'umwirabura wa mbere w'Afurika y'Epfo mu 1994?"
+    },
+    "options": {
+      "en": [
+        "Jacob Zuma",
+        "Thabo Mbeki",
+        "Desmond Tutu",
+        "Nelson Mandela"
+      ],
+      "rw": [
+        "Jacob Zuma",
+        "Thabo Mbeki",
+        "Desmond Tutu",
+        "Nelson Mandela"
+      ]
+    }
+  },
+  {
+    "id": "afh-02",
+    "theme": "africa_history",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+    "text": {
+      "en": "In which country are the Great Pyramids of Giza?",
+      "rw": "Piramide nkuru za Giza ziri mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Libya",
+        "Sudan",
+        "Egypt",
+        "Morocco"
+      ],
+      "rw": [
+        "Libiya",
+        "Sudani",
+        "Misiri",
+        "Maroc"
+      ]
+    }
+  },
+  {
+    "id": "afh-03",
+    "theme": "africa_history",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+    "text": {
+      "en": "The Battle of Adwa (1896) was an Ethiopian victory over which country?",
+      "rw": "Urugamba rwa Adwa (1896) rwabaye intsinzi y'Ethiopiya kuri iki gihugu?"
+    },
+    "options": {
+      "en": [
+        "Italy",
+        "Britain",
+        "France",
+        "Portugal"
+      ],
+      "rw": [
+        "Ubutaliyani",
+        "Ubwongereza",
+        "Ubufaransa",
+        "Porutugali"
+      ]
+    }
+  },
+  {
+    "id": "afh-04",
+    "theme": "africa_history",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Musa_I_of_Mali",
+    "text": {
+      "en": "Which empire was ruled by Mansa Musa in the 14th century?",
+      "rw": "Ni ubuhe bwami Mansa Musa yayoboraga mu kinyejana cya 14?"
+    },
+    "options": {
+      "en": [
+        "Mali Empire",
+        "Songhai Empire",
+        "Benin Empire",
+        "Aksum"
+      ],
+      "rw": [
+        "Ubwami bwa Mali",
+        "Ubwami bwa Songhai",
+        "Ubwami bwa Benin",
+        "Aksum"
+      ]
+    }
+  },
+  {
+    "id": "afh-05",
+    "theme": "africa_history",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+    "text": {
+      "en": "Great Zimbabwe was the centre of a kingdom in which modern country?",
+      "rw": "Great Zimbabwe yari umurwa mukuru w'ubwami bwari mu gihugu ki cy'uyu munsi?"
+    },
+    "options": {
+      "en": [
+        "Mozambique",
+        "Zambia",
+        "Tanzania",
+        "Zimbabwe"
+      ],
+      "rw": [
+        "Mozambike",
+        "Zambia",
+        "Tanzaniya",
+        "Zimbabwe"
+      ]
+    }
+  },
+  {
+    "id": "afh-06",
+    "theme": "africa_history",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Lalibela",
+    "text": {
+      "en": "The rock-hewn churches of Lalibela are in which country?",
+      "rw": "Inzu z'amasengesho za Lalibela zibajwe mu bitare ziri mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Egypt",
+        "Eritrea",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "rw": [
+        "Misiri",
+        "Eritereya",
+        "Kenya",
+        "Ethiopiya"
+      ]
+    }
+  },
+  {
+    "id": "afh-07",
+    "theme": "africa_history",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Organisation_of_African_Unity",
+    "text": {
+      "en": "In which year was the Organisation of African Unity (OAU) founded?",
+      "rw": "Ni mu mwaka uhe hashyizweho Umuryango w'Ubumwe bw'Afurika (OAU)?"
+    },
+    "options": {
+      "en": [
+        "1963",
+        "1945",
+        "1975",
+        "1980"
+      ],
+      "rw": [
+        "1963",
+        "1945",
+        "1975",
+        "1980"
+      ]
+    }
+  },
+  {
+    "id": "afh-08",
+    "theme": "africa_history",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+    "text": {
+      "en": "The Kingdom of Aksum was located mainly in which two modern countries?",
+      "rw": "Ubwami bwa Aksum bwari cyane mu bihugu ki bibiri by'uyu munsi?"
+    },
+    "options": {
+      "en": [
+        "Ghana and Togo",
+        "Ethiopia and Eritrea",
+        "Morocco and Algeria",
+        "Kenya and Uganda"
+      ],
+      "rw": [
+        "Gana na Togo",
+        "Ethiopiya na Eritereya",
+        "Maroc na Alijeriya",
+        "Kenya na Uganda"
+      ]
+    }
+  },
+  {
+    "id": "afh-09",
+    "theme": "africa_history",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Timbuktu",
+    "text": {
+      "en": "Timbuktu, the famous city of learning, is in which country?",
+      "rw": "Timbuktu, umujyi uzwiho ubumenyi, uri mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Chad",
+        "Niger",
+        "Mali",
+        "Senegal"
+      ],
+      "rw": [
+        "Chad",
+        "Niger",
+        "Mali",
+        "Senegal"
+      ]
+    }
+  },
+  {
+    "id": "afh-10",
+    "theme": "africa_history",
+    "difficulty": "hard",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Carthage",
+    "text": {
+      "en": "Carthage, Rome's great rival, was located in which modern country?",
+      "rw": "Carthage, umwanzi w'ikirenga wa Roma, yari mu gihugu ki cy'uyu munsi?"
+    },
+    "options": {
+      "en": [
+        "Morocco",
+        "Algeria",
+        "Libya",
+        "Tunisia"
+      ],
+      "rw": [
+        "Maroc",
+        "Alijeriya",
+        "Libiya",
+        "Tunisiya"
+      ]
+    }
+  }
+]

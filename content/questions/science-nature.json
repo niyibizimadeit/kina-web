@@ -1,0 +1,252 @@
+[
+  {
+    "id": "sn-01",
+    "theme": "science_nature",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "text": {
+      "en": "Which gas do plants take in from the air to make their food?",
+      "rw": "Ni iyihe gaze ibimera bifata mu kirere kugira ngo bikore ibiryo?"
+    },
+    "options": {
+      "en": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "rw": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ]
+    }
+  },
+  {
+    "id": "sn-02",
+    "theme": "science_nature",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Water",
+    "text": {
+      "en": "What is the chemical formula of water?",
+      "rw": "Ni iyihe fomula ya chimie y'amazi?"
+    },
+    "options": {
+      "en": [
+        "H2O",
+        "CO2",
+        "O2",
+        "NaCl"
+      ],
+      "rw": [
+        "H2O",
+        "CO2",
+        "O2",
+        "NaCl"
+      ]
+    }
+  },
+  {
+    "id": "sn-03",
+    "theme": "science_nature",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cheetah",
+    "text": {
+      "en": "Which is the fastest land animal?",
+      "rw": "Ni iyihe nyamaswa yo ku butaka yihuta cyane?"
+    },
+    "options": {
+      "en": [
+        "Cheetah",
+        "Lion",
+        "Horse",
+        "Ostrich"
+      ],
+      "rw": [
+        "Cheetah",
+        "Lion",
+        "Horse",
+        "Ostrich"
+      ]
+    }
+  },
+  {
+    "id": "sn-04",
+    "theme": "science_nature",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Blue_whale",
+    "text": {
+      "en": "What is the largest animal on Earth?",
+      "rw": "Ni iyihe nyamaswa nini cyane ku isi?"
+    },
+    "options": {
+      "en": [
+        "Blue whale",
+        "African elephant",
+        "Giraffe",
+        "Great white shark"
+      ],
+      "rw": [
+        "Blue whale",
+        "African elephant",
+        "Giraffe",
+        "Great white shark"
+      ]
+    }
+  },
+  {
+    "id": "sn-05",
+    "theme": "science_nature",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mars",
+    "text": {
+      "en": "Which planet is known as the 'Red Planet'?",
+      "rw": "Ni uwuhe mubumbe uzwi ku izina rya 'Red Planet'?"
+    },
+    "options": {
+      "en": [
+        "Mercury",
+        "Venus",
+        "Jupiter",
+        "Mars"
+      ],
+      "rw": [
+        "Mercury",
+        "Venus",
+        "Jupiter",
+        "Mars"
+      ]
+    }
+  },
+  {
+    "id": "sn-06",
+    "theme": "science_nature",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+    "text": {
+      "en": "How many bones does an adult human body usually have?",
+      "rw": "Umubiri w'umuntu mukuru usanzwe ufite amagufwa angahe?"
+    },
+    "options": {
+      "en": [
+        "206",
+        "186",
+        "226",
+        "250"
+      ],
+      "rw": [
+        "206",
+        "186",
+        "226",
+        "250"
+      ]
+    }
+  },
+  {
+    "id": "sn-07",
+    "theme": "science_nature",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Heart",
+    "text": {
+      "en": "Which organ pumps blood around the body?",
+      "rw": "Ni iyihe ngingo yo mu mubiri itamburiza amaraso?"
+    },
+    "options": {
+      "en": [
+        "Kidney",
+        "Lungs",
+        "Liver",
+        "Heart"
+      ],
+      "rw": [
+        "Impyiko",
+        "Ibihaha",
+        "Umwijima",
+        "Umutima"
+      ]
+    }
+  },
+  {
+    "id": "sn-08",
+    "theme": "science_nature",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Diamond",
+    "text": {
+      "en": "What is the hardest natural substance on Earth?",
+      "rw": "Ni iki kintu gikomeye cyane ku isi gisanzweho?"
+    },
+    "options": {
+      "en": [
+        "Gold",
+        "Diamond",
+        "Iron",
+        "Quartz"
+      ],
+      "rw": [
+        "Zahabu",
+        "Diamant",
+        "Icyuma",
+        "Quartz"
+      ]
+    }
+  },
+  {
+    "id": "sn-09",
+    "theme": "science_nature",
+    "difficulty": "hard",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bat",
+    "text": {
+      "en": "Which mammal is the only one capable of true flight?",
+      "rw": "Ni iyihe nyamaswa yonsa yonyine ishobora kuguruka?"
+    },
+    "options": {
+      "en": [
+        "Bat",
+        "Flying squirrel",
+        "Sugar glider",
+        "Colugo"
+      ],
+      "rw": [
+        "Bat",
+        "Flying squirrel",
+        "Sugar glider",
+        "Colugo"
+      ]
+    }
+  },
+  {
+    "id": "sn-10",
+    "theme": "science_nature",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/DNA",
+    "text": {
+      "en": "In 1953, which pair described the double helix structure of DNA?",
+      "rw": "Mu 1953, ni bande babiri basobanuye imiterere ya double helix ya DNA?"
+    },
+    "options": {
+      "en": [
+        "Pasteur and Koch",
+        "Darwin and Wallace",
+        "Watson and Crick",
+        "Newton and Einstein"
+      ],
+      "rw": [
+        "Pasteur and Koch",
+        "Darwin and Wallace",
+        "Watson and Crick",
+        "Newton and Einstein"
+      ]
+    }
+  }
+]

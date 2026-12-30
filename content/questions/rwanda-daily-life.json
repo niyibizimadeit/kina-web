@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rw-day-01",
+    "theme": "rwanda_daily_life",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "text": {
+      "en": "What is 'ubugari' mainly made from?",
+      "rw": "'Ubugari' bukorerwa mu ki cyane?"
+    },
+    "options": {
+      "en": [
+        "Potatoes",
+        "Wheat flour",
+        "Rice",
+        "Cassava or maize flour"
+      ],
+      "rw": [
+        "Ibirayi",
+        "Ifu y'ingano",
+        "Umuceri",
+        "Ifu y'imyumbati cyangwa y'ibigori"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-02",
+    "theme": "rwanda_daily_life",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Isombe",
+    "text": {
+      "en": "'Isombe' is a popular Rwandan dish made mainly from what?",
+      "rw": "'Isombe' ni ifunguro rizwi cyane mu Rwanda rikorerwa mu ki?"
+    },
+    "options": {
+      "en": [
+        "Cabbage",
+        "Spinach",
+        "Cassava leaves",
+        "Beans"
+      ],
+      "rw": [
+        "Amashu",
+        "Epina",
+        "Amababi y'imyumbati",
+        "Ibishyimbo"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-03",
+    "theme": "rwanda_daily_life",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Banana_wine",
+    "text": {
+      "en": "What is 'urwagwa'?",
+      "rw": "'Urwagwa' ni iki?"
+    },
+    "options": {
+      "en": [
+        "Honey",
+        "Milk tea",
+        "Porridge",
+        "Banana wine"
+      ],
+      "rw": [
+        "Ubuki",
+        "Icyayi cy'amata",
+        "Igikoma",
+        "Inzoga y'ibitoke"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-04",
+    "theme": "rwanda_daily_life",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rwandan_franc",
+    "text": {
+      "en": "What is the currency of Rwanda called?",
+      "rw": "Ifaranga ry'u Rwanda ryitwa iki?"
+    },
+    "options": {
+      "en": [
+        "Rwandan shilling",
+        "Rwandan dinar",
+        "Rwandan dollar",
+        "Rwandan franc"
+      ],
+      "rw": [
+        "Shilingi y'u Rwanda",
+        "Dinari y'u Rwanda",
+        "Dolari y'u Rwanda",
+        "Ifaranga ry'u Rwanda"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-05",
+    "theme": "rwanda_daily_life",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Kitenge",
+    "text": {
+      "en": "What is 'igitenge'?",
+      "rw": "'Igitenge' ni iki?"
+    },
+    "options": {
+      "en": [
+        "Colourful printed cloth worn across the body",
+        "A basket",
+        "A drum",
+        "A type of bread"
+      ],
+      "rw": [
+        "Imyambaro y'amabara yanditse yambarwa",
+        "Igitebo",
+        "Ingoma",
+        "Umugati"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-06",
+    "theme": "rwanda_daily_life",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/RwandAir",
+    "text": {
+      "en": "What is the name of Rwanda's national airline?",
+      "rw": "Ni iyihe sosiyete y'indege y'igihugu cy'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Akagera Airways",
+        "Air Rwanda",
+        "Kina Air",
+        "RwandAir"
+      ],
+      "rw": [
+        "Akagera Airways",
+        "Air Rwanda",
+        "Kina Air",
+        "RwandAir"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-07",
+    "theme": "rwanda_daily_life",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kigali",
+    "text": {
+      "en": "Which of these is a common shared way to travel around Kigali?",
+      "rw": "Ni ubuhe buryo busanzwe abantu bakoresha mu kugenda i Kigali?"
+    },
+    "options": {
+      "en": [
+        "Trams",
+        "Moto-taxis and minibuses",
+        "Ferries",
+        "Subway trains"
+      ],
+      "rw": [
+        "Tramu",
+        "Moto na mini-bus",
+        "Amato",
+        "Metro"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-08",
+    "theme": "rwanda_daily_life",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Rwanda",
+    "text": {
+      "en": "On which date is Rwanda's Independence Day?",
+      "rw": "U Rwanda rwizihiza umunsi w'ubwigenge ku wa ngaha?"
+    },
+    "options": {
+      "en": [
+        "1 May",
+        "4 July",
+        "1 July",
+        "25 September"
+      ],
+      "rw": [
+        "1 Gicurasi",
+        "4 Nyakanga",
+        "1 Nyakanga",
+        "25 Nzeri"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-09",
+    "theme": "rwanda_daily_life",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Rwanda",
+    "text": {
+      "en": "Which of these is an official language of Rwanda?",
+      "rw": "Ni uruhe rurimi ruri mu byemewe n'amategeko mu Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Portuguese",
+        "Swahili",
+        "Arabic",
+        "Lingala"
+      ],
+      "rw": [
+        "Igiporutugali",
+        "Igiswahili",
+        "Icyarabu",
+        "Lingala"
+      ]
+    }
+  },
+  {
+    "id": "rw-day-10",
+    "theme": "rwanda_daily_life",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Amahoro_Stadium",
+    "text": {
+      "en": "What is the name of the national stadium in Kigali?",
+      "rw": "Ni iyihe sitade nkuru y'igihugu iri i Kigali?"
+    },
+    "options": {
+      "en": [
+        "Stade Nyamirambo",
+        "Stade Amahoro",
+        "Stade Huye",
+        "Stade Rubavu"
+      ],
+      "rw": [
+        "Stade Nyamirambo",
+        "Stade Amahoro",
+        "Stade Huye",
+        "Stade Rubavu"
+      ]
+    }
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rw-cul-01",
+    "theme": "rwanda_culture",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Intore_dance",
+    "text": {
+      "en": "What is the name of the traditional Rwandan warrior dance?",
+      "rw": "Ni iyihe mbyino gakondo y'u Rwanda y'abarwanyi?"
+    },
+    "options": {
+      "en": [
+        "Intore",
+        "Umushanana",
+        "Igisoro",
+        "Inanga"
+      ],
+      "rw": [
+        "Intore",
+        "Umushanana",
+        "Igisoro",
+        "Inanga"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-02",
+    "theme": "rwanda_culture",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Umushanana",
+    "text": {
+      "en": "What is 'umushanana'?",
+      "rw": "'Umushanana' ni iki?"
+    },
+    "options": {
+      "en": [
+        "A dish",
+        "A drum",
+        "A traditional Rwandan outfit",
+        "A dance"
+      ],
+      "rw": [
+        "Ifunguro",
+        "Ingoma",
+        "Imyambaro gakondo y'u Rwanda",
+        "Imbyino"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-03",
+    "theme": "rwanda_culture",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Umuganda",
+    "text": {
+      "en": "Umuganda is a monthly day of what in Rwanda?",
+      "rw": "Umuganda ni umunsi w'ukwezi w'iki mu Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Market day",
+        "Harvest celebration",
+        "Music festival",
+        "Community work"
+      ],
+      "rw": [
+        "Umunsi w'isoko",
+        "Umunsi w'isarura",
+        "Iserukiramuco ry'umuziki",
+        "Akazi ka rubanda"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-04",
+    "theme": "rwanda_culture",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Imigongo",
+    "text": {
+      "en": "Imigongo is a traditional Rwandan art form made from what material?",
+      "rw": "Imigongo ni ubuhanzi gakondo bw'u Rwanda bukozwe mu ki?"
+    },
+    "options": {
+      "en": [
+        "Sisal",
+        "Clay",
+        "Cow dung",
+        "Wood"
+      ],
+      "rw": [
+        "Amasaka",
+        "Ibumba",
+        "Amase y'inka",
+        "Ibiti"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-05",
+    "theme": "rwanda_culture",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Rwanda",
+    "text": {
+      "en": "Which colours are on the national flag of Rwanda?",
+      "rw": "Ni ayahe mabara ari ku ibendera ry'igihugu cy'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Red, white and black",
+        "Blue, yellow and green",
+        "Green, white and red",
+        "Blue, white and orange"
+      ],
+      "rw": [
+        "Umutuku, umweru n'umukara",
+        "Ubururu, umuhondo n'icyatsi",
+        "Icyatsi, umweru n'umutuku",
+        "Ubururu, umweru n'umuhondo"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-06",
+    "theme": "rwanda_culture",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Agaseke",
+    "text": {
+      "en": "What is 'agaseke'?",
+      "rw": "'Agaseke' ni iki?"
+    },
+    "options": {
+      "en": [
+        "A woven basket",
+        "A drum",
+        "A crown",
+        "A spear"
+      ],
+      "rw": [
+        "Igitebo kiboshye",
+        "Ingoma",
+        "Ikamba",
+        "Icumu"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-07",
+    "theme": "rwanda_culture",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Umuganura",
+    "text": {
+      "en": "What does the Umuganura festival celebrate?",
+      "rw": "Iserukiramuco ry'Umuganura ryizihiza iki?"
+    },
+    "options": {
+      "en": [
+        "A royal wedding",
+        "The first harvests of the season",
+        "The New Year",
+        "The naming of a child"
+      ],
+      "rw": [
+        "Ubukwe bw'umwami",
+        "Isarura rya mbere ry'igihembwe",
+        "Umwaka mushya",
+        "Ukwita izina ry'umwana"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-08",
+    "theme": "rwanda_culture",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kwita_Izina",
+    "text": {
+      "en": "What is named at Rwanda's annual 'Kwita Izina' ceremony?",
+      "rw": "Ni iki gitangirwa izina mu muhango ngarukamwaka wa 'Kwita Izina' mu Rwanda?"
+    },
+    "options": {
+      "en": [
+        "New boats",
+        "New bridges",
+        "Mountain gorillas",
+        "New villages"
+      ],
+      "rw": [
+        "Amato mashya",
+        "Imiraro mishya",
+        "Ingagi z'umusozi",
+        "Imidugudu mishya"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-09",
+    "theme": "rwanda_culture",
+    "difficulty": "hard",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mancala",
+    "text": {
+      "en": "Igisoro, a traditional Rwandan game, is played with what?",
+      "rw": "Igisoro ni umukino gakondo w'u Rwanda; ukiniramo iki?"
+    },
+    "options": {
+      "en": [
+        "A board with holes and seeds",
+        "A racket and a ball",
+        "Cards and dice",
+        "A net and a ball"
+      ],
+      "rw": [
+        "Ikibaho gifite imyenge n'imbuto",
+        "Rakete n'umupira",
+        "Amakarita n'utubuye",
+        "Urushundura n'umupira"
+      ]
+    }
+  },
+  {
+    "id": "rw-cul-10",
+    "theme": "rwanda_culture",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nyanza,_Rwanda",
+    "text": {
+      "en": "In which town is Rwanda's King's Palace Museum, the traditional royal residence?",
+      "rw": "Ni uwuhe mujyi uriho inzu ndangamurage y'ingoro y'umwami, ari yo nzu gakondo y'umwami w'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Rubavu",
+        "Nyanza",
+        "Rusizi",
+        "Nyagatare"
+      ],
+      "rw": [
+        "Rubavu",
+        "Nyanza",
+        "Rusizi",
+        "Nyagatare"
+      ]
+    }
+  }
+]

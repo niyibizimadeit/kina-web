@@ -1,4 +1,5 @@
 import { Hono } from 'hono'
+import { adminRoutes } from './adminRoutes'
 import { ensureGuestSession } from './session'
 import {
   LOCALE_COOKIE,
@@ -36,5 +37,7 @@ app.get('/api/me', async (c) => {
   if (setCookie) response.headers.append('set-cookie', setCookie)
   return response
 })
+
+app.route('/api/admin', adminRoutes)
 
 export default app

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "aff-01",
+    "theme": "africa_football",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations",
+    "text": {
+      "en": "Which country has won the most Africa Cup of Nations titles?",
+      "rw": "Ni ikihe gihugu cyatsindiye ibikombe byinshi bya Africa Cup of Nations?"
+    },
+    "options": {
+      "en": [
+        "Cameroon",
+        "Egypt",
+        "Ghana",
+        "Nigeria"
+      ],
+      "rw": [
+        "Kameruni",
+        "Misiri",
+        "Gana",
+        "Nijeriya"
+      ]
+    }
+  },
+  {
+    "id": "aff-02",
+    "theme": "africa_football",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nigeria_national_football_team",
+    "text": {
+      "en": "Which national team is nicknamed the 'Super Eagles'?",
+      "rw": "Ni iyihe ikipe y'igihugu yitwa 'Super Eagles'?"
+    },
+    "options": {
+      "en": [
+        "Ghana",
+        "Nigeria",
+        "Senegal",
+        "Cameroon"
+      ],
+      "rw": [
+        "Gana",
+        "Nijeriya",
+        "Senegali",
+        "Kameruni"
+      ]
+    }
+  },
+  {
+    "id": "aff-03",
+    "theme": "africa_football",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
+    "text": {
+      "en": "Which national team is nicknamed the 'Black Stars'?",
+      "rw": "Ni iyihe ikipe y'igihugu yitwa 'Black Stars'?"
+    },
+    "options": {
+      "en": [
+        "Ivory Coast",
+        "Nigeria",
+        "Ghana",
+        "Mali"
+      ],
+      "rw": [
+        "Côte d'Ivoire",
+        "Nijeriya",
+        "Gana",
+        "Mali"
+      ]
+    }
+  },
+  {
+    "id": "aff-04",
+    "theme": "africa_football",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "text": {
+      "en": "Which African country reached the semi-finals of the 2022 FIFA World Cup?",
+      "rw": "Ni ikihe gihugu cyo muri Afurika cyageze kuri semi-final mu gikombe cy'isi cya FIFA cya 2022?"
+    },
+    "options": {
+      "en": [
+        "Ghana",
+        "Senegal",
+        "Morocco",
+        "Cameroon"
+      ],
+      "rw": [
+        "Gana",
+        "Senegali",
+        "Maroc",
+        "Kameruni"
+      ]
+    }
+  },
+  {
+    "id": "aff-05",
+    "theme": "africa_football",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/George_Weah",
+    "text": {
+      "en": "Which African player won the Ballon d'Or in 1995?",
+      "rw": "Ni uwuhe mukinnyi w'umunyafurika watsindiye igihembo cya Ballon d'Or mu 1995?"
+    },
+    "options": {
+      "en": [
+        "Didier Drogba",
+        "Abedi Pelé",
+        "Samuel Eto'o",
+        "George Weah"
+      ],
+      "rw": [
+        "Didier Drogba",
+        "Abedi Pelé",
+        "Samuel Eto'o",
+        "George Weah"
+      ]
+    }
+  },
+  {
+    "id": "aff-06",
+    "theme": "africa_football",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/CAF_Champions_League",
+    "text": {
+      "en": "Which club has won the most CAF Champions League titles?",
+      "rw": "Ni iyihe ikipe yatsindiye ibikombe byinshi bya CAF Champions League?"
+    },
+    "options": {
+      "en": [
+        "Espérance de Tunis",
+        "TP Mazembe",
+        "Al Ahly",
+        "Wydad AC"
+      ],
+      "rw": [
+        "Espérance de Tunis",
+        "TP Mazembe",
+        "Al Ahly",
+        "Wydad AC"
+      ]
+    }
+  },
+  {
+    "id": "aff-07",
+    "theme": "africa_football",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2021_Africa_Cup_of_Nations",
+    "text": {
+      "en": "Which country won the 2021 Africa Cup of Nations (played in early 2022)?",
+      "rw": "Ni ikihe gihugu cyatsindiye Africa Cup of Nations 2021 (yakinwe mu ntangiriro za 2022)?"
+    },
+    "options": {
+      "en": [
+        "Cameroon",
+        "Egypt",
+        "Senegal",
+        "Algeria"
+      ],
+      "rw": [
+        "Kameruni",
+        "Misiri",
+        "Senegali",
+        "Alijeriya"
+      ]
+    }
+  },
+  {
+    "id": "aff-08",
+    "theme": "africa_football",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team",
+    "text": {
+      "en": "Which national team is nicknamed 'The Elephants'?",
+      "rw": "Ni iyihe ikipe y'igihugu yitwa 'The Elephants'?"
+    },
+    "options": {
+      "en": [
+        "Senegal",
+        "Ivory Coast",
+        "Mali",
+        "Guinea"
+      ],
+      "rw": [
+        "Senegali",
+        "Côte d'Ivoire",
+        "Mali",
+        "Gineya"
+      ]
+    }
+  },
+  {
+    "id": "aff-09",
+    "theme": "africa_football",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cameroon_national_football_team",
+    "text": {
+      "en": "Which African team was the first to reach a FIFA World Cup quarter-final?",
+      "rw": "Ni iyihe ikipe yo muri Afurika yageze bwa mbere mu cyiciro cya kane (quarter-final) mu gikombe cy'isi cya FIFA?"
+    },
+    "options": {
+      "en": [
+        "Senegal",
+        "Cameroon",
+        "Ghana",
+        "Morocco"
+      ],
+      "rw": [
+        "Senegali",
+        "Kameruni",
+        "Gana",
+        "Maroc"
+      ]
+    }
+  },
+  {
+    "id": "aff-10",
+    "theme": "africa_football",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2021_Africa_Cup_of_Nations_final",
+    "text": {
+      "en": "Who scored the winning penalty for Senegal in the 2021 AFCON final?",
+      "rw": "Ni nde washyize penariti yatsindiye Senegali mu mukino wanyuma wa AFCON 2021?"
+    },
+    "options": {
+      "en": [
+        "Édouard Mendy",
+        "Kalidou Koulibaly",
+        "Sadio Mané",
+        "Cheikhou Kouyaté"
+      ],
+      "rw": [
+        "Édouard Mendy",
+        "Kalidou Koulibaly",
+        "Sadio Mané",
+        "Cheikhou Kouyaté"
+      ]
+    }
+  }
+]

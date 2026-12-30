@@ -26,6 +26,8 @@ jobs:
       - run: npm test
       # The local D1 database the dev server reads (cf dev keeps it in .cloudflare/state).
       - run: npm run db:migrate
+      - run: npm run db:seed
+      - run: printf 'ADMIN_KEY=e2e-admin-key\n' > .dev.vars
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v7

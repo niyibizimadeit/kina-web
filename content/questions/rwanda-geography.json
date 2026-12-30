@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rw-geo-01",
+    "theme": "rwanda_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kigali",
+    "text": {
+      "en": "What is the capital city of Rwanda?",
+      "rw": "Ni uwuhe mujyi mukurwu w'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Rubavu",
+        "Huye",
+        "Musanze",
+        "Kigali"
+      ],
+      "rw": [
+        "Rubavu",
+        "Huye",
+        "Musanze",
+        "Kigali"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-02",
+    "theme": "rwanda_geography",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Lake_Kivu",
+    "text": {
+      "en": "Which lake lies along the western border of Rwanda?",
+      "rw": "Ni ikiyaga kihe kiri ku mupaka w'iburengerazuba bw'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Lake Victoria",
+        "Lake Kivu",
+        "Lake Tanganyika",
+        "Lake Muhazi"
+      ],
+      "rw": [
+        "Ikiyaga cya Victoria",
+        "Ikiyaga cya Kivu",
+        "Ikiyaga cya Tanganyika",
+        "Ikiyaga cya Muhazi"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-03",
+    "theme": "rwanda_geography",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mount_Karisimbi",
+    "text": {
+      "en": "What is the highest mountain in Rwanda?",
+      "rw": "Ni umusozi uhe muremure kurusha iyandi mu Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Mount Huye",
+        "Mount Karisimbi",
+        "Mount Muhabura",
+        "Mount Bisoke"
+      ],
+      "rw": [
+        "Umusozi wa Huye",
+        "Umusozi wa Karisimbi",
+        "Umusozi wa Muhabura",
+        "Umusozi wa Bisoke"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-04",
+    "theme": "rwanda_geography",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Volcanoes_National_Park",
+    "text": {
+      "en": "In which national park can Rwanda's mountain gorillas be found?",
+      "rw": "Ni iyihe parike y'igihugu ushobora kubonamo ingagi z'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Volcanoes National Park",
+        "Akagera National Park",
+        "Nyungwe National Park",
+        "Gishwati National Park"
+      ],
+      "rw": [
+        "Parike y'igihugu ya Volcanoes",
+        "Parike y'igihugu ya Akagera",
+        "Parike y'igihugu ya Nyungwe",
+        "Parike y'igihugu ya Gishwati"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-05",
+    "theme": "rwanda_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Akagera_National_Park",
+    "text": {
+      "en": "Which national park in eastern Rwanda is known for savannah wildlife like lions and giraffes?",
+      "rw": "Ni iyihe parike y'igihugu yo mu Burasirazuba bw'u Rwanda izwiho inyamaswa zo mu ishyamba nka intare na twiga?"
+    },
+    "options": {
+      "en": [
+        "Mukura National Park",
+        "Nyungwe National Park",
+        "Volcanoes National Park",
+        "Akagera National Park"
+      ],
+      "rw": [
+        "Parike y'igihugu ya Mukura",
+        "Parike y'igihugu ya Nyungwe",
+        "Parike y'igihugu ya Volcanoes",
+        "Parike y'igihugu ya Akagera"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-06",
+    "theme": "rwanda_geography",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nyungwe_Forest_National_Park",
+    "text": {
+      "en": "What is the name of the big rainforest national park in southwestern Rwanda, famous for its canopy walkway?",
+      "rw": "Ni iyihe parike y'igihugu y'ishyamba rinini iri mu majyepfo-uburengerazuba bw'u Rwanda, izwiho inzira yo hejuru y'ibiti?"
+    },
+    "options": {
+      "en": [
+        "Akagera National Park",
+        "Nyungwe Forest National Park",
+        "Volcanoes National Park",
+        "Gishwati National Park"
+      ],
+      "rw": [
+        "Parike y'igihugu ya Akagera",
+        "Parike y'igihugu ya Nyungwe",
+        "Parike y'igihugu ya Volcanoes",
+        "Parike y'igihugu ya Gishwati"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-07",
+    "theme": "rwanda_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Rwanda",
+    "text": {
+      "en": "How many provinces does Rwanda have?",
+      "rw": "U Rwanda rufite intara zingahe?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "12",
+        "5"
+      ],
+      "rw": [
+        "3",
+        "4",
+        "12",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-08",
+    "theme": "rwanda_geography",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Rwanda",
+    "text": {
+      "en": "Which of these is NOT one of Rwanda's five provinces?",
+      "rw": "Ni iyihe itari muri izo ntara eshanu z'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Central Province",
+        "Northern Province",
+        "Eastern Province",
+        "Western Province"
+      ],
+      "rw": [
+        "Intara yo Hagati",
+        "Intara y'Amajyaruguru",
+        "Intara y'Iburasirazuba",
+        "Intara y'Iburengerazuba"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-09",
+    "theme": "rwanda_geography",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kagera_River",
+    "text": {
+      "en": "Which river flows north along Rwanda's eastern border with Tanzania?",
+      "rw": "Ni uwuhe mugezi utemba werekeza mu majyaruguru ku mupaka w'u Rwanda na Tanzaniya?"
+    },
+    "options": {
+      "en": [
+        "Mukungwa River",
+        "Akagera River",
+        "Nyabarongo River",
+        "Rusizi River"
+      ],
+      "rw": [
+        "Umugezi wa Mukungwa",
+        "Umugezi w'Akagera",
+        "Umugezi wa Nyabarongo",
+        "Umugezi wa Rusizi"
+      ]
+    }
+  },
+  {
+    "id": "rw-geo-10",
+    "theme": "rwanda_geography",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ruzizi_River",
+    "text": {
+      "en": "Which river flows out of the southern end of Lake Kivu and forms part of the border with the DRC?",
+      "rw": "Ni uwuhe mugezi usohoka mu nkomoko y'epfo y'Ikiyaga cya Kivu ugakora umupaka na DR Congo?"
+    },
+    "options": {
+      "en": [
+        "Nyabarongo River",
+        "Ruzizi River",
+        "Mwogo River",
+        "Sebeya River"
+      ],
+      "rw": [
+        "Umugezi wa Nyabarongo",
+        "Umugezi wa Ruzizi",
+        "Umugezi wa Mwogo",
+        "Umugezi wa Sebeya"
+      ]
+    }
+  }
+]

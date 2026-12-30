@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rws-01",
+    "theme": "rwanda_sport",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Rwanda_national_football_team",
+    "text": {
+      "en": "What is the nickname of Rwanda's national football team?",
+      "rw": "Ikipe y'igihugu y'umupira w'amaguru y'u Rwanda izwi ku izina riki?"
+    },
+    "options": {
+      "en": [
+        "The Lions",
+        "Amavubi (The Wasps)",
+        "The Eagles",
+        "The Warriors"
+      ],
+      "rw": [
+        "The Lions",
+        "Amavubi (The Wasps)",
+        "The Eagles",
+        "The Warriors"
+      ]
+    }
+  },
+  {
+    "id": "rws-02",
+    "theme": "rwanda_sport",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2016_African_Nations_Championship",
+    "text": {
+      "en": "In which year did Rwanda host the African Nations Championship (CHAN)?",
+      "rw": "Ni mu mwaka uhe u Rwanda rwakiriye irushanwa rya African Nations Championship (CHAN)?"
+    },
+    "options": {
+      "en": [
+        "2012",
+        "2016",
+        "2018",
+        "2022"
+      ],
+      "rw": [
+        "2012",
+        "2016",
+        "2018",
+        "2022"
+      ]
+    }
+  },
+  {
+    "id": "rws-03",
+    "theme": "rwanda_sport",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tour_du_Rwanda",
+    "text": {
+      "en": "What is the name of Rwanda's professional cycling race?",
+      "rw": "Ni iyihe siganwa ry'agare ry'umwuga ry'u Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Giro Rwanda",
+        "Tour de Kigali",
+        "Vuelta Rwanda",
+        "Tour du Rwanda"
+      ],
+      "rw": [
+        "Giro Rwanda",
+        "Tour de Kigali",
+        "Vuelta Rwanda",
+        "Tour du Rwanda"
+      ]
+    }
+  },
+  {
+    "id": "rws-04",
+    "theme": "rwanda_sport",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/APR_FC",
+    "text": {
+      "en": "Which of these is a famous Rwandan football club?",
+      "rw": "Ni iyihe ikipe y'umupira w'amaguru izwi cyane mu Rwanda?"
+    },
+    "options": {
+      "en": [
+        "Kaizer Chiefs",
+        "TP Mazembe",
+        "APR FC",
+        "Mamelodi Sundowns"
+      ],
+      "rw": [
+        "Kaizer Chiefs",
+        "TP Mazembe",
+        "APR FC",
+        "Mamelodi Sundowns"
+      ]
+    }
+  },
+  {
+    "id": "rws-05",
+    "theme": "rwanda_sport",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rayon_Sports_FC",
+    "text": {
+      "en": "What are the traditional colours of Rayon Sports?",
+      "rw": "Ni ayahe mabara gakondo y'ikipe ya Rayon Sports?"
+    },
+    "options": {
+      "en": [
+        "Green and white",
+        "Red and yellow",
+        "Blue and white",
+        "Red and black"
+      ],
+      "rw": [
+        "Icyatsi n'umweru",
+        "Umutuku n'umuhondo",
+        "Ubururu n'umweru",
+        "Umutuku n'umukara"
+      ]
+    }
+  },
+  {
+    "id": "rws-06",
+    "theme": "rwanda_sport",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/BK_Arena",
+    "text": {
+      "en": "Which arena in Kigali hosts major basketball finals and concerts?",
+      "rw": "Ni iyihe ngoro iri i Kigali yakirira imikino mikuru y'umupira w'agatebo n'ibitaramo?"
+    },
+    "options": {
+      "en": [
+        "Rubavu Dome",
+        "Amahoro Stadium",
+        "Huye Arena",
+        "BK Arena"
+      ],
+      "rw": [
+        "Rubavu Dome",
+        "Amahoro Stadium",
+        "Huye Arena",
+        "BK Arena"
+      ]
+    }
+  },
+  {
+    "id": "rws-07",
+    "theme": "rwanda_sport",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rwanda_at_the_Olympics",
+    "text": {
+      "en": "In which year did Rwanda first take part in the Olympic Games?",
+      "rw": "Ni mu mwaka uhe u Rwanda rwitabiriye imikino Olempike bwa mbere?"
+    },
+    "options": {
+      "en": [
+        "1996",
+        "1964",
+        "1984",
+        "2000"
+      ],
+      "rw": [
+        "1996",
+        "1964",
+        "1984",
+        "2000"
+      ]
+    }
+  },
+  {
+    "id": "rws-08",
+    "theme": "rwanda_sport",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rwanda_Premier_League",
+    "text": {
+      "en": "Which Rwandan club has won the most national league titles?",
+      "rw": "Ni iyihe ikipe y'u Rwanda yatsindiye ibikombe byinshi bya shampiyona y'igihugu?"
+    },
+    "options": {
+      "en": [
+        "Kiyovu Sports",
+        "Rayon Sports",
+        "Police FC",
+        "APR FC"
+      ],
+      "rw": [
+        "Kiyovu Sports",
+        "Rayon Sports",
+        "Police FC",
+        "APR FC"
+      ]
+    }
+  },
+  {
+    "id": "rws-09",
+    "theme": "rwanda_sport",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Tour_du_Rwanda",
+    "text": {
+      "en": "What category of UCI race has the Tour du Rwanda been since 2019?",
+      "rw": "Siganwa rya Tour du Rwanda riri mu rwego rw'ikihe mu masiganwa ya UCI kuva mu 2019?"
+    },
+    "options": {
+      "en": [
+        "1.Pro",
+        "2.1",
+        "WorldTour",
+        "2.2"
+      ],
+      "rw": [
+        "1.Pro",
+        "2.1",
+        "WorldTour",
+        "2.2"
+      ]
+    }
+  },
+  {
+    "id": "rws-10",
+    "theme": "rwanda_sport",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2004_Africa_Cup_of_Nations",
+    "text": {
+      "en": "In which year did Rwanda first qualify for the Africa Cup of Nations?",
+      "rw": "Ni mu mwaka uhe u Rwanda rwujuje ibisabwa bwa mbere mu gikombe cya Africa Cup of Nations?"
+    },
+    "options": {
+      "en": [
+        "1998",
+        "2004",
+        "2010",
+        "2013"
+      ],
+      "rw": [
+        "1998",
+        "2004",
+        "2010",
+        "2013"
+      ]
+    }
+  }
+]

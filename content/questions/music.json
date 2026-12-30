@@ -1,0 +1,252 @@
+[
+  {
+    "id": "mus-01",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Guitar",
+    "text": {
+      "en": "How many strings does a standard guitar have?",
+      "rw": "Igitari gisanzwe gifite imirongo ingahe?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ],
+      "rw": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ]
+    }
+  },
+  {
+    "id": "mus-02",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+    "text": {
+      "en": "Which music genre is known for rapping?",
+      "rw": "Ni ubuhe bwoko bw'umuziki buzwiho 'rapping'?"
+    },
+    "options": {
+      "en": [
+        "Opera",
+        "Classical music",
+        "Hip hop",
+        "Country music"
+      ],
+      "rw": [
+        "Opera",
+        "Umuziki wa kera",
+        "Hip hop",
+        "Country music"
+      ]
+    }
+  },
+  {
+    "id": "mus-03",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "text": {
+      "en": "Who is known as the 'King of Pop'?",
+      "rw": "Ni nde uzwi ku izina rya 'King of Pop'?"
+    },
+    "options": {
+      "en": [
+        "Michael Jackson",
+        "Elvis Presley",
+        "Bob Marley",
+        "Prince"
+      ],
+      "rw": [
+        "Michael Jackson",
+        "Elvis Presley",
+        "Bob Marley",
+        "Prince"
+      ]
+    }
+  },
+  {
+    "id": "mus-04",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flute",
+    "text": {
+      "en": "Which of these is a wind instrument?",
+      "rw": "Ni igikoresho kihe cy'umuziki kivuzwa mu mpumuro?"
+    },
+    "options": {
+      "en": [
+        "Flute",
+        "Drum",
+        "Guitar",
+        "Piano"
+      ],
+      "rw": [
+        "Flute",
+        "Drum",
+        "Guitar",
+        "Piano"
+      ]
+    }
+  },
+  {
+    "id": "mus-05",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kora",
+    "text": {
+      "en": "In which region did the kora, a 21-string harp, originate?",
+      "rw": "Inanga y'imirongo 21 yitwa kora yavukiye mu karere ki?"
+    },
+    "options": {
+      "en": [
+        "Central Africa",
+        "Southern Africa",
+        "East Africa",
+        "West Africa"
+      ],
+      "rw": [
+        "Afurika yo Hagati",
+        "Afurika y'Epfo",
+        "Afurika y'Iburasirazuba",
+        "Afurika y'Iburengerazuba"
+      ]
+    }
+  },
+  {
+    "id": "mus-06",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Afrobeats",
+    "text": {
+      "en": "The music genre 'Afrobeats' originated mainly in which country?",
+      "rw": "Ubwoko bw'umuziki 'Afrobeats' bwavukiye cyane mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Kenya",
+        "South Africa",
+        "Ghana",
+        "Nigeria"
+      ],
+      "rw": [
+        "Kenya",
+        "South Africa",
+        "Ghana",
+        "Nigeria"
+      ]
+    }
+  },
+  {
+    "id": "mus-07",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Grammy_Awards",
+    "text": {
+      "en": "Which music award gives out a golden gramophone statuette?",
+      "rw": "Ni ibihe bihembo by'umuziki bitanga igishushanyo cya gramophone ya zahabu?"
+    },
+    "options": {
+      "en": [
+        "Billboard Music Awards",
+        "Grammy Awards",
+        "Brit Awards",
+        "MTV VMAs"
+      ],
+      "rw": [
+        "Billboard Music Awards",
+        "Grammy Awards",
+        "Brit Awards",
+        "MTV VMAs"
+      ]
+    }
+  },
+  {
+    "id": "mus-08",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "text": {
+      "en": "In standard music notation, how many lines does the staff have?",
+      "rw": "Mu nyandiko y'umuziki isanzwe, umurongo (staff) ugizwe n'imirongo ingahe?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "rw": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "mus-09",
+    "theme": "music",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bob_Marley",
+    "text": {
+      "en": "Which Jamaican singer is famous for the song 'No Woman, No Cry'?",
+      "rw": "Ni nde muhanzi w'umunyajamayika waririmbye indirimbo 'No Woman, No Cry'?"
+    },
+    "options": {
+      "en": [
+        "Jimmy Cliff",
+        "Peter Tosh",
+        "Bob Marley",
+        "Burning Spear"
+      ],
+      "rw": [
+        "Jimmy Cliff",
+        "Peter Tosh",
+        "Bob Marley",
+        "Burning Spear"
+      ]
+    }
+  },
+  {
+    "id": "mus-10",
+    "theme": "music",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saxophone",
+    "text": {
+      "en": "Which family of instruments does the saxophone belong to?",
+      "rw": "Saxophone iri mu bwoko bwihe bw'ibikoresho by'umuziki?"
+    },
+    "options": {
+      "en": [
+        "Brass",
+        "Woodwind",
+        "String",
+        "Percussion"
+      ],
+      "rw": [
+        "Brass",
+        "Woodwind",
+        "String",
+        "Percussion"
+      ]
+    }
+  }
+]

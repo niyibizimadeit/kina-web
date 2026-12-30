@@ -1,0 +1,252 @@
+[
+  {
+    "id": "st-01",
+    "theme": "space_tech",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jupiter",
+    "text": {
+      "en": "Which planet is the largest in our solar system?",
+      "rw": "Ni uwuhe mubumbe munini cyane mu sisitemu y'izuba?"
+    },
+    "options": {
+      "en": [
+        "Earth",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "rw": [
+        "Earth",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ]
+    }
+  },
+  {
+    "id": "st-02",
+    "theme": "space_tech",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+    "text": {
+      "en": "Who was the first person to walk on the Moon?",
+      "rw": "Ni nde muntu wa mbere wakandagiye ku kwezi?"
+    },
+    "options": {
+      "en": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "rw": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ]
+    }
+  },
+  {
+    "id": "st-03",
+    "theme": "space_tech",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "text": {
+      "en": "What do we call the natural satellite that orbits the Earth?",
+      "rw": "Ikizenguruka isi cyitwa iki?"
+    },
+    "options": {
+      "en": [
+        "Venus",
+        "Mars",
+        "The Moon",
+        "The Sun"
+      ],
+      "rw": [
+        "Venus",
+        "Mars",
+        "Ukwezi",
+        "Izuba"
+      ]
+    }
+  },
+  {
+    "id": "st-04",
+    "theme": "space_tech",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "text": {
+      "en": "How many planets are in our solar system?",
+      "rw": "Mu sisitemu y'izuba hari imibumbe ingahe?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "rw": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ]
+    }
+  },
+  {
+    "id": "st-05",
+    "theme": "space_tech",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "text": {
+      "en": "What was the first artificial satellite sent into space in 1957?",
+      "rw": "Ni iyihe satelite ya mbere yoherejwe mu kirere mu 1957?"
+    },
+    "options": {
+      "en": [
+        "Apollo 1",
+        "Explorer 1",
+        "Vostok 1",
+        "Sputnik 1"
+      ],
+      "rw": [
+        "Apollo 1",
+        "Explorer 1",
+        "Vostok 1",
+        "Sputnik 1"
+      ]
+    }
+  },
+  {
+    "id": "st-06",
+    "theme": "space_tech",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+    "text": {
+      "en": "Who was the first human to travel into space in 1961?",
+      "rw": "Ni nde muntu wa mbere wagiye mu kirere mu 1961?"
+    },
+    "options": {
+      "en": [
+        "Yuri Gagarin",
+        "Alan Shepard",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "rw": [
+        "Yuri Gagarin",
+        "Alan Shepard",
+        "John Glenn",
+        "Neil Armstrong"
+      ]
+    }
+  },
+  {
+    "id": "st-07",
+    "theme": "space_tech",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "text": {
+      "en": "What is the name of the space telescope launched in 1990?",
+      "rw": "Ni iyihe telesikope yo mu kirere yashyizwe mu kirere mu 1990?"
+    },
+    "options": {
+      "en": [
+        "Hubble",
+        "James Webb",
+        "Kepler",
+        "Chandra"
+      ],
+      "rw": [
+        "Hubble",
+        "James Webb",
+        "Kepler",
+        "Chandra"
+      ]
+    }
+  },
+  {
+    "id": "st-08",
+    "theme": "space_tech",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "text": {
+      "en": "In the name 'WWW', invented by Tim Berners-Lee, what does the W stand for?",
+      "rw": "Mu izina 'WWW' ryahimbwe na Tim Berners-Lee, inyuguti W ihagarariye iki?"
+    },
+    "options": {
+      "en": [
+        "World Wireless Web",
+        "World Wide Web",
+        "Web World Wide",
+        "Worldwide Wires"
+      ],
+      "rw": [
+        "World Wireless Web",
+        "World Wide Web",
+        "Web World Wide",
+        "Worldwide Wires"
+      ]
+    }
+  },
+  {
+    "id": "st-09",
+    "theme": "space_tech",
+    "difficulty": "hard",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+    "text": {
+      "en": "Which planet has the Great Red Spot, a giant storm bigger than Earth?",
+      "rw": "Ni uwuhe mubumbe ufite 'Great Red Spot', inkubi y'umuyaga nini kurusha isi?"
+    },
+    "options": {
+      "en": [
+        "Jupiter",
+        "Mars",
+        "Saturn",
+        "Venus"
+      ],
+      "rw": [
+        "Jupiter",
+        "Mars",
+        "Saturn",
+        "Venus"
+      ]
+    }
+  },
+  {
+    "id": "st-10",
+    "theme": "space_tech",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+    "text": {
+      "en": "Who is often called the world's first computer programmer?",
+      "rw": "Ni nde ukunze kwitwa umuntu wa mbere wakora porogaramu za mudasobwa ku isi?"
+    },
+    "options": {
+      "en": [
+        "Marie Curie",
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Hedy Lamarr"
+      ],
+      "rw": [
+        "Marie Curie",
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Hedy Lamarr"
+      ]
+    }
+  }
+]

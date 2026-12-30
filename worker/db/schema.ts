@@ -80,3 +80,53 @@ export const sessions = sqliteTable('sessions', {
     .references(() => players.id, { onDelete: 'cascade' }),
   expiresAt: integer('expires_at', { mode: 'timestamp_ms' }).notNull(),
 })
+
+/** Trivia questions. Nothing goes live without a source and a second person's check. */
+export const questions = sqliteTable(
+  'questions',
+  {
+    id: text('id').primaryKey(),
+    theme: text('theme').notNull(),
+    /** easy | medium | hard. */
+    difficulty: text('difficulty').notNull(),
+    textRw: text('text_rw').notNull(),
+    textEn: text('text_en').notNull(),
+    /** JSON arrays of 4 strings, same order in both languages. */
+    optionsRw: text('options_rw').notNull(),
+    optionsEn: text('options_en').notNull(),
+    /** 0..3, the same index in both languages. */
+    answer: integer('answer').notNull(),
+    sourceUrl: text('source_url').notNull(),
+    /** draft (to check) | approved | rejected. */
+    status: text('status').notNull().default('draft'),
+    reviewNote: text('review_note'),
+    checkedBy: text('checked_by'),
+    checkedAt: integer('checked_at', { mode: 'timestamp_ms' }),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+    updatedAt: integer('updated_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (t) => [index('questions_status_idx').on(t.status), index('questions_theme_idx').on(t.theme)],
+)
+
+/** The 10 questions of one day (YYYY-MM-DD, Kigali), one rotating theme. */
+export const dailySets = sqliteTable('daily_sets', {
+  day: text('day').primaryKey(),
+  theme: text('theme').notNull(),
+  /** JSON array of 10 question ids. */
+  questionIds: text('question_ids').notNull(),
+  createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+})
+
+/** One scored run a day per player. */
+export const dailyRuns = sqliteTable(
+  'daily_runs',
+  {
+    playerId: text('player_id').notNull(),
+    day: text('day').notNull(),
+    /** JSON: [{ questionId, choice, ms }] */
+    answers: text('answers').notNull(),
+    score: integer('score').notNull(),
+    ms: integer('ms').notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.playerId, t.day] })],
+)

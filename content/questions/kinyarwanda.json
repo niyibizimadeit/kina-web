@@ -1,0 +1,252 @@
+[
+  {
+    "id": "kin-01",
+    "theme": "kinyarwanda",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/muraho",
+    "text": {
+      "en": "What does 'Muraho' mean?",
+      "rw": "Ijambo 'Muraho' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Goodbye",
+        "Hello",
+        "Thank you",
+        "Please"
+      ],
+      "rw": [
+        "Goodbye",
+        "Hello",
+        "Thank you",
+        "Please"
+      ]
+    }
+  },
+  {
+    "id": "kin-02",
+    "theme": "kinyarwanda",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/murakoze",
+    "text": {
+      "en": "What does 'Murakoze' mean?",
+      "rw": "Ijambo 'Murakoze' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Good morning",
+        "Thank you",
+        "Sorry",
+        "Yes"
+      ],
+      "rw": [
+        "Good morning",
+        "Thank you",
+        "Sorry",
+        "Yes"
+      ]
+    }
+  },
+  {
+    "id": "kin-03",
+    "theme": "kinyarwanda",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/yego",
+    "text": {
+      "en": "What does 'Yego' mean?",
+      "rw": "Ijambo 'Yego' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Yes",
+        "No",
+        "Maybe",
+        "Please"
+      ],
+      "rw": [
+        "Yes",
+        "No",
+        "Maybe",
+        "Please"
+      ]
+    }
+  },
+  {
+    "id": "kin-04",
+    "theme": "kinyarwanda",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/amazi",
+    "text": {
+      "en": "What does 'Amazi' mean?",
+      "rw": "Ijambo 'Amazi' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Water",
+        "Fire",
+        "Milk",
+        "Bread"
+      ],
+      "rw": [
+        "Water",
+        "Fire",
+        "Milk",
+        "Bread"
+      ]
+    }
+  },
+  {
+    "id": "kin-05",
+    "theme": "kinyarwanda",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/gatanu",
+    "text": {
+      "en": "What does 'Gatanu' mean?",
+      "rw": "Ijambo 'Gatanu' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Three",
+        "Four",
+        "Five",
+        "Ten"
+      ],
+      "rw": [
+        "Three",
+        "Four",
+        "Five",
+        "Ten"
+      ]
+    }
+  },
+  {
+    "id": "kin-06",
+    "theme": "kinyarwanda",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/umusozi",
+    "text": {
+      "en": "What does 'Umusozi' mean?",
+      "rw": "Ijambo 'Umusozi' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Forest",
+        "River",
+        "Mountain",
+        "Road"
+      ],
+      "rw": [
+        "Forest",
+        "River",
+        "Mountain",
+        "Road"
+      ]
+    }
+  },
+  {
+    "id": "kin-07",
+    "theme": "kinyarwanda",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/ishuri",
+    "text": {
+      "en": "What does 'Ishuri' mean?",
+      "rw": "Ijambo 'Ishuri' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "School",
+        "Market",
+        "Church",
+        "Hospital"
+      ],
+      "rw": [
+        "School",
+        "Market",
+        "Church",
+        "Hospital"
+      ]
+    }
+  },
+  {
+    "id": "kin-08",
+    "theme": "kinyarwanda",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/umukinnyi",
+    "text": {
+      "en": "What does 'Umukinnyi' mean?",
+      "rw": "Ijambo 'Umukinnyi' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Spectator",
+        "Referee",
+        "Coach",
+        "Player"
+      ],
+      "rw": [
+        "Spectator",
+        "Referee",
+        "Coach",
+        "Player"
+      ]
+    }
+  },
+  {
+    "id": "kin-09",
+    "theme": "kinyarwanda",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/ikipe",
+    "text": {
+      "en": "What does 'Ikipe' mean?",
+      "rw": "Ijambo 'Ikipe' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Goal",
+        "Ball",
+        "Team",
+        "Field"
+      ],
+      "rw": [
+        "Goal",
+        "Ball",
+        "Team",
+        "Field"
+      ]
+    }
+  },
+  {
+    "id": "kin-10",
+    "theme": "kinyarwanda",
+    "difficulty": "hard",
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/ikibuga",
+    "text": {
+      "en": "What does 'Ikibuga' mean?",
+      "rw": "Ijambo 'Ikibuga' risobanura iki mu Cyongereza?"
+    },
+    "options": {
+      "en": [
+        "Field",
+        "Ball",
+        "Goal",
+        "Whistle"
+      ],
+      "rw": [
+        "Field",
+        "Ball",
+        "Goal",
+        "Whistle"
+      ]
+    }
+  }
+]

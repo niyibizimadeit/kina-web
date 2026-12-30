@@ -1,0 +1,252 @@
+[
+  {
+    "id": "afc-01",
+    "theme": "africa_culture",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Swahili_language",
+    "text": {
+      "en": "Swahili is most widely spoken along which coast of Africa?",
+      "rw": "Igiswahili kivugwa cyane ku nkombe iyihe y'Afurika?"
+    },
+    "options": {
+      "en": [
+        "North Africa",
+        "West Africa",
+        "East Africa",
+        "Southern Africa"
+      ],
+      "rw": [
+        "Afurika y'Amajyaruguru",
+        "Afurika y'Iburengerazuba",
+        "Afurika y'Iburasirazuba",
+        "Afurika y'Epfo"
+      ]
+    }
+  },
+  {
+    "id": "afc-02",
+    "theme": "africa_culture",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Maasai_people",
+    "text": {
+      "en": "The Maasai people are traditionally associated with which two countries?",
+      "rw": "Abamaasai bazwi cyane mu bihugu ki bibiri?"
+    },
+    "options": {
+      "en": [
+        "Kenya and Tanzania",
+        "Ghana and Nigeria",
+        "Egypt and Sudan",
+        "Angola and Namibia"
+      ],
+      "rw": [
+        "Kenya na Tanzaniya",
+        "Gana na Nijeriya",
+        "Misiri na Sudani",
+        "Angola na Namibiya"
+      ]
+    }
+  },
+  {
+    "id": "afc-03",
+    "theme": "africa_culture",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+    "text": {
+      "en": "The Great Sphinx of Giza is what kind of monument?",
+      "rw": "Sphinx nkuru ya Giza ni iki?"
+    },
+    "options": {
+      "en": [
+        "A tomb",
+        "A pyramid",
+        "A temple",
+        "A statue with a lion's body and a human head"
+      ],
+      "rw": [
+        "Imva",
+        "Piramide",
+        "Inzu y'amasengesho",
+        "Igishushanyo gifite umubiri w'intare n'umutwe w'umuntu"
+      ]
+    }
+  },
+  {
+    "id": "afc-04",
+    "theme": "africa_culture",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kente_cloth",
+    "text": {
+      "en": "Kente is a colourful woven cloth from which country?",
+      "rw": "Kente ni umwenda w'amabara uboshye ukomoka mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Ethiopia",
+        "Kenya",
+        "Morocco",
+        "Ghana"
+      ],
+      "rw": [
+        "Ethiopiya",
+        "Kenya",
+        "Maroc",
+        "Gana"
+      ]
+    }
+  },
+  {
+    "id": "afc-05",
+    "theme": "africa_culture",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar",
+    "text": {
+      "en": "How many months does the Ethiopian calendar have?",
+      "rw": "Kalendari y'Ethiopiya ifite amezi angahe?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "10",
+        "13",
+        "14"
+      ],
+      "rw": [
+        "12",
+        "10",
+        "13",
+        "14"
+      ]
+    }
+  },
+  {
+    "id": "afc-06",
+    "theme": "africa_culture",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dogon_people",
+    "text": {
+      "en": "The Dogon people are known for their cliff villages and masks in which country?",
+      "rw": "Abadogon bazwi ku midugudu yabo yo ku rutare n'amasike mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Mali",
+        "Kenya",
+        "Nigeria",
+        "Ethiopia"
+      ],
+      "rw": [
+        "Mali",
+        "Kenya",
+        "Nijeriya",
+        "Ethiopiya"
+      ]
+    }
+  },
+  {
+    "id": "afc-07",
+    "theme": "africa_culture",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Anansi",
+    "text": {
+      "en": "What is the name of the clever spider in West African folk tales?",
+      "rw": "Ni iki izina ry'igitagangurirwa gikora amayeri mu migani yo mu Burengerazuba bw'Afurika?"
+    },
+    "options": {
+      "en": [
+        "Kwaku",
+        "Simba",
+        "Anansi",
+        "Nyame"
+      ],
+      "rw": [
+        "Kwaku",
+        "Simba",
+        "Anansi",
+        "Nyame"
+      ]
+    }
+  },
+  {
+    "id": "afc-08",
+    "theme": "africa_culture",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nollywood",
+    "text": {
+      "en": "Nollywood is the film industry of which country?",
+      "rw": "Nollywood ni inganda z'amafilime z'igihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Ghana",
+        "Nigeria",
+        "Kenya",
+        "South Africa"
+      ],
+      "rw": [
+        "Gana",
+        "Nijeriya",
+        "Kenya",
+        "Afurika y'Epfo"
+      ]
+    }
+  },
+  {
+    "id": "afc-09",
+    "theme": "africa_culture",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Amharic",
+    "text": {
+      "en": "Amharic is an official working language of which country?",
+      "rw": "Amharic ni ururimi rwemewe n'amategeko rw'igihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Ethiopia",
+        "Eritrea",
+        "Somalia",
+        "Djibouti"
+      ],
+      "rw": [
+        "Ethiopiya",
+        "Eritereya",
+        "Somaliya",
+        "Djibouti"
+      ]
+    }
+  },
+  {
+    "id": "afc-10",
+    "theme": "africa_culture",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "text": {
+      "en": "The Great Mosque of Djenné, the world's largest mud-brick building, is in which country?",
+      "rw": "Umusigiti mukuru wa Djenné, inyubako nini cyane y'amatafari y'ibumba ku isi, uri mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Senegal",
+        "Niger",
+        "Mali",
+        "Burkina Faso"
+      ],
+      "rw": [
+        "Senegal",
+        "Niger",
+        "Mali",
+        "Burkina Faso"
+      ]
+    }
+  }
+]

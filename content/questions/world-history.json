@@ -1,0 +1,252 @@
+[
+  {
+    "id": "wh-01",
+    "theme": "world_history",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+    "text": {
+      "en": "In which country were the ancient Olympic Games first held?",
+      "rw": "Imikino ya kera ya Olempike yabereye bwa mbere mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Italy",
+        "Greece",
+        "Egypt",
+        "France"
+      ],
+      "rw": [
+        "Ubutaliyani",
+        "Ubugereki",
+        "Misiri",
+        "Ubufaransa"
+      ]
+    }
+  },
+  {
+    "id": "wh-02",
+    "theme": "world_history",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "text": {
+      "en": "Who was the first President of the United States?",
+      "rw": "Ni nde perezida wa mbere wa Leta Zunze Ubumwe za Amerika?"
+    },
+    "options": {
+      "en": [
+        "John Adams",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "George Washington"
+      ],
+      "rw": [
+        "John Adams",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    }
+  },
+  {
+    "id": "wh-03",
+    "theme": "world_history",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "text": {
+      "en": "The Great Wall was built in which country?",
+      "rw": "Urukuta Runini (Great Wall) rwubatswe mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Japan",
+        "China",
+        "India",
+        "Egypt"
+      ],
+      "rw": [
+        "Ubuyapani",
+        "Ubushinwa",
+        "Ubuhinde",
+        "Misiri"
+      ]
+    }
+  },
+  {
+    "id": "wh-04",
+    "theme": "world_history",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "text": {
+      "en": "Who wrote the plays 'Romeo and Juliet' and 'Hamlet'?",
+      "rw": "Ni nde wanditse amakinamico 'Romeo and Juliet' na 'Hamlet'?"
+    },
+    "options": {
+      "en": [
+        "Mark Twain",
+        "Charles Dickens",
+        "William Shakespeare",
+        "Homer"
+      ],
+      "rw": [
+        "Mark Twain",
+        "Charles Dickens",
+        "William Shakespeare",
+        "Homer"
+      ]
+    }
+  },
+  {
+    "id": "wh-05",
+    "theme": "world_history",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "text": {
+      "en": "Who built Europe's movable-type printing press around 1440?",
+      "rw": "Ni nde wahimbye imashini y'icapiro ikoresha ibice byimuka mu Burayi ahagana mu 1440?"
+    },
+    "options": {
+      "en": [
+        "Johannes Gutenberg",
+        "Leonardo da Vinci",
+        "Galileo Galilei",
+        "Isaac Newton"
+      ],
+      "rw": [
+        "Johannes Gutenberg",
+        "Leonardo da Vinci",
+        "Galileo Galilei",
+        "Isaac Newton"
+      ]
+    }
+  },
+  {
+    "id": "wh-06",
+    "theme": "world_history",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "text": {
+      "en": "Marie Curie won Nobel Prizes in which two sciences?",
+      "rw": "Marie Curie yatsindiye ibihembo bya Nobel mu siyansi ki ebyiri?"
+    },
+    "options": {
+      "en": [
+        "Physics and Mathematics",
+        "Physics and Medicine",
+        "Chemistry and Medicine",
+        "Physics and Chemistry"
+      ],
+      "rw": [
+        "Fiziki na Matematiki",
+        "Fiziki na Ubuvuzi",
+        "Chimie na Ubuvuzi",
+        "Fiziki na Chimie"
+      ]
+    }
+  },
+  {
+    "id": "wh-07",
+    "theme": "world_history",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "text": {
+      "en": "In which year did the Berlin Wall fall?",
+      "rw": "Ni mu mwaka uhe urukuta rwa Berlin rwaguye?"
+    },
+    "options": {
+      "en": [
+        "1985",
+        "1991",
+        "1989",
+        "1993"
+      ],
+      "rw": [
+        "1985",
+        "1991",
+        "1989",
+        "1993"
+      ]
+    }
+  },
+  {
+    "id": "wh-08",
+    "theme": "world_history",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "text": {
+      "en": "In which year was the United Nations founded?",
+      "rw": "Ni mu mwaka uhe hashyizweho Umuryango w'Abibumbye?"
+    },
+    "options": {
+      "en": [
+        "1945",
+        "1919",
+        "1950",
+        "1939"
+      ],
+      "rw": [
+        "1945",
+        "1919",
+        "1950",
+        "1939"
+      ]
+    }
+  },
+  {
+    "id": "wh-09",
+    "theme": "world_history",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "text": {
+      "en": "In which year did the Wright brothers make the first powered airplane flight?",
+      "rw": "Ni mu mwaka uhe abavandimwe Wright bakoze indege ya mbere ifite moteri?"
+    },
+    "options": {
+      "en": [
+        "1912",
+        "1903",
+        "1895",
+        "1927"
+      ],
+      "rw": [
+        "1912",
+        "1903",
+        "1895",
+        "1927"
+      ]
+    }
+  },
+  {
+    "id": "wh-10",
+    "theme": "world_history",
+    "difficulty": "hard",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "text": {
+      "en": "The Silk Road connected China with which region?",
+      "rw": "Inzira y'Hariri yahuzaga Ubushinwa n'akarere ki?"
+    },
+    "options": {
+      "en": [
+        "Australia",
+        "The Mediterranean",
+        "South America",
+        "Antarctica"
+      ],
+      "rw": [
+        "Ositaraliya",
+        "Akarere ka Mediterane",
+        "Amerika y'Epfo",
+        "Antaritike"
+      ]
+    }
+  }
+]

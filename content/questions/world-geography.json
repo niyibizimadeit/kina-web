@@ -1,0 +1,252 @@
+[
+  {
+    "id": "wg-01",
+    "theme": "world_geography",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "text": {
+      "en": "What is the largest ocean on Earth?",
+      "rw": "Ni iyihe nyanja nini cyane ku isi?"
+    },
+    "options": {
+      "en": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "rw": [
+        "Inyanja y'Ubuhinde",
+        "Inyanja ya Atalantika",
+        "Inyanja ya Pasifika",
+        "Inyanja ya Aktika"
+      ]
+    }
+  },
+  {
+    "id": "wg-02",
+    "theme": "world_geography",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "text": {
+      "en": "What is the capital of Japan?",
+      "rw": "Ni uwuhe mujyi mukurwu w'Ubuyapani?"
+    },
+    "options": {
+      "en": [
+        "Kyoto",
+        "Osaka",
+        "Tokyo",
+        "Seoul"
+      ],
+      "rw": [
+        "Kyoto",
+        "Osaka",
+        "Tokyo",
+        "Seoul"
+      ]
+    }
+  },
+  {
+    "id": "wg-03",
+    "theme": "world_geography",
+    "difficulty": "easy",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "text": {
+      "en": "Which desert is the largest hot desert in the world?",
+      "rw": "Ni ubuhe butayu bwo mu turere dushyushye bunini cyane ku isi?"
+    },
+    "options": {
+      "en": [
+        "Sahara",
+        "Gobi",
+        "Kalahari",
+        "Mojave"
+      ],
+      "rw": [
+        "Sahara",
+        "Gobi",
+        "Kalahari",
+        "Mojave"
+      ]
+    }
+  },
+  {
+    "id": "wg-04",
+    "theme": "world_geography",
+    "difficulty": "easy",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "text": {
+      "en": "Which is the smallest country in the world by area?",
+      "rw": "Ni ikihe gihugu gito cyane ku isi ku buso?"
+    },
+    "options": {
+      "en": [
+        "Monaco",
+        "Vatican City",
+        "Nauru",
+        "Malta"
+      ],
+      "rw": [
+        "Monaco",
+        "Vatican City",
+        "Nauru",
+        "Malta"
+      ]
+    }
+  },
+  {
+    "id": "wg-05",
+    "theme": "world_geography",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Canberra",
+    "text": {
+      "en": "What is the capital of Australia?",
+      "rw": "Ni uwuhe mujyi mukurwu wa Ositaraliya?"
+    },
+    "options": {
+      "en": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ],
+      "rw": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ]
+    }
+  },
+  {
+    "id": "wg-06",
+    "theme": "world_geography",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "text": {
+      "en": "Which mountain is the tallest above sea level?",
+      "rw": "Ni uwuhe musozi muremure kurusha iyandi hejuru y'inyanja?"
+    },
+    "options": {
+      "en": [
+        "Mount Everest",
+        "K2",
+        "Mount Kilimanjaro",
+        "Denali"
+      ],
+      "rw": [
+        "Umusozi wa Everest",
+        "K2",
+        "Umusozi wa Kilimanjaro",
+        "Denali"
+      ]
+    }
+  },
+  {
+    "id": "wg-07",
+    "theme": "world_geography",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "text": {
+      "en": "Which river is traditionally considered the longest in the world?",
+      "rw": "Ni uwuhe mugezi uzwi nka muremure kurusha iyandi ku isi?"
+    },
+    "options": {
+      "en": [
+        "Mississippi",
+        "Amazon",
+        "Yangtze",
+        "Nile"
+      ],
+      "rw": [
+        "Mississippi",
+        "Amazon",
+        "Yangtze",
+        "Nile"
+      ]
+    }
+  },
+  {
+    "id": "wg-08",
+    "theme": "world_geography",
+    "difficulty": "medium",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border",
+    "text": {
+      "en": "Which two countries share the longest international border?",
+      "rw": "Ni ibihe bihugu bibiri bifitanye umupaka muremure kurusha iyandi ku isi?"
+    },
+    "options": {
+      "en": [
+        "Chile and Argentina",
+        "Russia and China",
+        "Canada and the United States",
+        "India and China"
+      ],
+      "rw": [
+        "Shili na Arijantina",
+        "Uburusiya n'Ubushinwa",
+        "Kanada na Leta Zunze Ubumwe za Amerika",
+        "Ubuhinde n'Ubushinwa"
+      ]
+    }
+  },
+  {
+    "id": "wg-09",
+    "theme": "world_geography",
+    "difficulty": "hard",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Greenland",
+    "text": {
+      "en": "Which is the largest island in the world?",
+      "rw": "Ni ikihe kirwa kinini cyane ku isi?"
+    },
+    "options": {
+      "en": [
+        "Madagascar",
+        "New Guinea",
+        "Borneo",
+        "Greenland"
+      ],
+      "rw": [
+        "Madagascar",
+        "New Guinea",
+        "Borneo",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "id": "wg-10",
+    "theme": "world_geography",
+    "difficulty": "hard",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "text": {
+      "en": "Lake Baikal, the world's deepest lake, is in which country?",
+      "rw": "Ikiyaga Baikal, ikiyaga cyimbitse cyane ku isi, kiri mu gihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Kazakhstan",
+        "Mongolia",
+        "China"
+      ],
+      "rw": [
+        "Uburusiya",
+        "Kazakhstan",
+        "Mongolia",
+        "Ubushinwa"
+      ]
+    }
+  }
+]

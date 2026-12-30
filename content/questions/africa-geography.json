@@ -1,0 +1,252 @@
+[
+  {
+    "id": "afg-01",
+    "theme": "africa_geography",
+    "difficulty": "easy",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "text": {
+      "en": "Which is the largest country in Africa by area?",
+      "rw": "Ni ikihe gihugu kinini cyane muri Afurika ku buso?"
+    },
+    "options": {
+      "en": [
+        "Egypt",
+        "Nigeria",
+        "Algeria",
+        "South Africa"
+      ],
+      "rw": [
+        "Egypt",
+        "Nigeria",
+        "Algeria",
+        "South Africa"
+      ]
+    }
+  },
+  {
+    "id": "afg-02",
+    "theme": "africa_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "text": {
+      "en": "Which is the highest mountain in Africa?",
+      "rw": "Ni umusozi uhe muremure kurusha iyandi muri Afurika?"
+    },
+    "options": {
+      "en": [
+        "Mount Cameroon",
+        "Mount Kenya",
+        "Mount Stanley",
+        "Mount Kilimanjaro"
+      ],
+      "rw": [
+        "Umusozi wa Cameroon",
+        "Umusozi wa Kenya",
+        "Umusozi wa Stanley",
+        "Umusozi wa Kilimanjaro"
+      ]
+    }
+  },
+  {
+    "id": "afg-03",
+    "theme": "africa_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "text": {
+      "en": "Which is the largest lake in Africa?",
+      "rw": "Ni ikiyaga kihe kinini cyane muri Afurika?"
+    },
+    "options": {
+      "en": [
+        "Lake Turkana",
+        "Lake Tanganyika",
+        "Lake Chad",
+        "Lake Victoria"
+      ],
+      "rw": [
+        "Ikiyaga cya Turkana",
+        "Ikiyaga cya Tanganyika",
+        "Ikiyaga cya Chad",
+        "Ikiyaga cya Victoria"
+      ]
+    }
+  },
+  {
+    "id": "afg-04",
+    "theme": "africa_geography",
+    "difficulty": "easy",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Nairobi",
+    "text": {
+      "en": "What is the capital of Kenya?",
+      "rw": "Ni uwuhe mujyi mukurwu wa Kenya?"
+    },
+    "options": {
+      "en": [
+        "Addis Ababa",
+        "Mombasa",
+        "Kampala",
+        "Nairobi"
+      ],
+      "rw": [
+        "Addis Ababa",
+        "Mombasa",
+        "Kampala",
+        "Nairobi"
+      ]
+    }
+  },
+  {
+    "id": "afg-05",
+    "theme": "africa_geography",
+    "difficulty": "medium",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kampala",
+    "text": {
+      "en": "What is the capital of Uganda?",
+      "rw": "Ni uwuhe mujyi mukurwu wa Uganda?"
+    },
+    "options": {
+      "en": [
+        "Juba",
+        "Entebbe",
+        "Kigali",
+        "Kampala"
+      ],
+      "rw": [
+        "Juba",
+        "Entebbe",
+        "Kigali",
+        "Kampala"
+      ]
+    }
+  },
+  {
+    "id": "afg-06",
+    "theme": "africa_geography",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gitega",
+    "text": {
+      "en": "What is the capital of Burundi (since 2019)?",
+      "rw": "Ni uwuhe mujyi mukurwu wa Burundi (kuva mu 2019)?"
+    },
+    "options": {
+      "en": [
+        "Gitega",
+        "Bujumbura",
+        "Kigali",
+        "Dodoma"
+      ],
+      "rw": [
+        "Gitega",
+        "Bujumbura",
+        "Kigali",
+        "Dodoma"
+      ]
+    }
+  },
+  {
+    "id": "afg-07",
+    "theme": "africa_geography",
+    "difficulty": "medium",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "text": {
+      "en": "Victoria Falls lies on the border of which two countries?",
+      "rw": "Amasumo ya Victoria ari ku mupaka w'ibihugu ki?"
+    },
+    "options": {
+      "en": [
+        "Zambia and Zimbabwe",
+        "Kenya and Tanzania",
+        "Egypt and Sudan",
+        "Nigeria and Benin"
+      ],
+      "rw": [
+        "Zambia na Zimbabwe",
+        "Kenya na Tanzaniya",
+        "Misiri na Sudani",
+        "Nigeria na Benin"
+      ]
+    }
+  },
+  {
+    "id": "afg-08",
+    "theme": "africa_geography",
+    "difficulty": "medium",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Madagascar",
+    "text": {
+      "en": "Which is the largest island country in Africa?",
+      "rw": "Ni ikihe gihugu kigizwe n'ibirwa kinini cyane muri Afurika?"
+    },
+    "options": {
+      "en": [
+        "Mauritius",
+        "Madagascar",
+        "Seychelles",
+        "Comoros"
+      ],
+      "rw": [
+        "Mauritius",
+        "Madagascar",
+        "Seychelles",
+        "Comoros"
+      ]
+    }
+  },
+  {
+    "id": "afg-09",
+    "theme": "africa_geography",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+    "text": {
+      "en": "Which is the deepest lake in Africa?",
+      "rw": "Ni ikiyaga kihe cyimbitse cyane muri Afurika?"
+    },
+    "options": {
+      "en": [
+        "Lake Malawi",
+        "Lake Victoria",
+        "Lake Tanganyika",
+        "Lake Albert"
+      ],
+      "rw": [
+        "Ikiyaga cya Malawi",
+        "Ikiyaga cya Victoria",
+        "Ikiyaga cya Tanganyika",
+        "Ikiyaga cya Albert"
+      ]
+    }
+  },
+  {
+    "id": "afg-10",
+    "theme": "africa_geography",
+    "difficulty": "hard",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "text": {
+      "en": "Which African country has the largest population?",
+      "rw": "Ni ikihe gihugu cyo muri Afurika gifite abaturage benshi cyane?"
+    },
+    "options": {
+      "en": [
+        "Ethiopia",
+        "Egypt",
+        "Nigeria",
+        "South Africa"
+      ],
+      "rw": [
+        "Ethiopia",
+        "Egypt",
+        "Nigeria",
+        "South Africa"
+      ]
+    }
+  }
+]
