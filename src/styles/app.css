@@ -1,0 +1,199 @@
+@import "tailwindcss";
+/* design/index.html is a design reference, not app markup — keep Tailwind out of it. */
+@source not "../../design";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* Fonts hosted with the app (design.md §4): Latin only, 5 files. */
+@font-face {
+  font-family: "Unbounded";
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/unbounded-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Unbounded";
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/unbounded-900.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Figtree";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/figtree-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Figtree";
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/figtree-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Figtree";
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/figtree-800.woff2") format("woff2");
+}
+
+/* Theme tokens — exact values from design.md §2. Dark flips on [data-theme=dark]. */
+:root {
+  --bg: #ffffff;
+  --surface: #f5f6fb;
+  --tint: #eef1ff;
+  --line: rgba(20, 22, 60, 0.09);
+  --text: #0a1033;
+  --muted: #5b5e78;
+  --accent-text: #2a4bff;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #080c22;
+  --surface: #141a3a;
+  --tint: #1a2352;
+  --line: rgba(255, 255, 255, 0.11);
+  --text: #ffffff;
+  --muted: #b4b7d0;
+  --accent-text: #93a6ff;
+  color-scheme: dark;
+}
+
+/* Brand colours, type, breakpoints, radii (design.md §2, §4, §5). */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-blue: #2a4bff;
+  --color-blue-light: #5b78ff;
+  --color-blue-deep: #1226a8;
+  --color-blue-soft: #7c93ff;
+  --color-ink: #0a1033;
+  --color-gold: #e9b949;
+  --color-gold-on-white: #e3a62f;
+  --color-gold-pale: #ffe09a;
+
+  --font-display: "Unbounded", sans-serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+  --tracking-display: -0.04em;
+
+  /* instructions.md §16: phone < 700, tablet 700–1099, computer ≥ 1100. */
+  --breakpoint-*: initial;
+  --breakpoint-tab: 700px;
+  --breakpoint-desk: 1100px;
+
+  --radius-sq: 16px;
+  --radius-nav: 18px;
+  --radius-btn: 20px;
+  --radius-tile-sm: 22px;
+  --radius-tile: 24px;
+  --radius-tile-lg: 26px;
+  --radius-panel: 34px;
+}
+
+/* Semantic tokens follow the theme. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-tint: var(--tint);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent-text: var(--accent-text);
+}
+
+/* Gradients (design.md §2). */
+@utility bg-hero {
+  background-image: linear-gradient(135deg, #5b78ff 0%, #2a4bff 45%, #1226a8 100%);
+}
+@utility bg-gold-button {
+  background-image: linear-gradient(180deg, #ffe7a3 0%, #edbe52 45%, #c98f2b 100%);
+}
+@utility bg-win {
+  background-image: radial-gradient(circle at 50% 38%, #5b78ff, #2a4bff 42%, #1226a8);
+}
+/* Glass: only on blue. */
+@utility glass {
+  background-image: linear-gradient(
+    150deg,
+    rgba(255, 255, 255, 0.34),
+    rgba(255, 255, 255, 0.1) 55%,
+    rgba(255, 255, 255, 0.2)
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.14);
+}
+@utility rounded-card {
+  border-radius: 9.2% / 6.6%;
+}
+
+/* Type roles (design.md §4). Unbounded carries -0.04em tracking. */
+@utility type-big {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 46px;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+}
+@utility type-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 28px;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+@utility type-section {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+@utility type-button {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+@utility type-body {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.5;
+}
+@utility type-small {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
