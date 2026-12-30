@@ -9,7 +9,7 @@ Items marked **[DEFAULT]** are starting choices that Prince has not confirmed. B
 1. Read `readme.md`, `design/index.html` and `design.md` before writing code.
 2. Work through `todo.md` in order. Do not start a phase until the check at the end of the one before it passes.
 3. Match the design. If a screen is not in `design/index.html`, ask before inventing one.
-4. Never put a secret in the code or in Git. Local secrets go in `.dev.vars`; live ones go in with `wrangler secret put`.
+4. Never put a secret in the code or in Git. Local secrets go in `.dev.vars`; live ones go in with `cf workers secrets update`.
 5. Never add a paid service without asking.
 6. Kina is fully bilingual, Kinyarwanda and English. All text on screen comes from `src/i18n/rw.json` and `en.json`. No hard-coded copy. Section 17 has the rules.
 7. Game rules are pure functions with tests. A rule without a test is not finished.

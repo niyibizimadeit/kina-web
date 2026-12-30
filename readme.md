@@ -91,8 +91,9 @@ kina/
   worker/
     index.ts           routes
     room.ts            the Room Durable Object
-    db/                schema and migrations
-  wrangler.jsonc
+    db/                schema
+  migrations/          D1 migrations, applied with npm run db:migrate
+  cloudflare.config.ts  the Worker, its assets and bindings (cf CLI)
 ```
 
 The design page is named `index.html`, and so is Vite's app entry. Keep the design page in `design/` so the two never overwrite each other.

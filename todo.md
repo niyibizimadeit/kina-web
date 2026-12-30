@@ -25,17 +25,17 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 
 ## Phase 1: Foundation
 
-- [ ] React + Vite + TypeScript with the Cloudflare Vite plugin and Hono
-- [ ] Tailwind with every token from `design.md`; light, dark and the switch
-- [ ] Unbounded and Figtree hosted with the app
-- [ ] Phone and computer layouts, switching at the widths in `instructions.md` section 16
-- [ ] Logo, cards and icons as components
-- [ ] Shared components from `design.md` section 6, on one test page
-- [ ] `rw.json` and `en.json` from `design/i18n`, the language switch, and the first-visit rule (`instructions.md` section 17)
-- [ ] A test that fails when the two files don't match, and screenshots of every screen in both languages
-- [ ] D1 schema and first migration, including `settings` and `player_days`
-- [ ] Vitest and Playwright set up; tests run on every push
-- [ ] First deploy to a free `workers.dev` address
+- [x] React + Vite + TypeScript with the Cloudflare Vite plugin and Hono
+- [x] Tailwind with every token from `design.md`; light, dark and the switch
+- [x] Unbounded and Figtree hosted with the app
+- [x] Phone and computer layouts, switching at the widths in `instructions.md` section 16
+- [x] Logo, cards and icons as components
+- [x] Shared components from `design.md` section 6, on one test page
+- [x] `rw.json` and `en.json` from `design/i18n`, the language switch, and the first-visit rule (`instructions.md` section 17)
+- [x] A test that fails when the two files don't match, and screenshots of every screen in both languages
+- [x] D1 schema and first migration, including `settings` and `player_days`
+- [x] Vitest and Playwright set up; tests run on every push
+- [x] First deploy to a free `workers.dev` address
 
 **Check:** the test page matches the design on a real phone and on a computer, in light and dark. A push deploys itself.
 
@@ -105,7 +105,7 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 
 ## Phase 7: Players and rankings
 
-- [ ] **[YOU]** Create a Google Cloud project and the sign-in keys, then add them with `wrangler secret put`
+- [ ] **[YOU]** Create a Google Cloud project and the sign-in keys, then add them with `cf workers secrets update`
 - [ ] Sign in with Google, storing only the account ID
 - [ ] Move guest progress into the account
 - [ ] "Open in Chrome" or "Open in Safari" with the one-time link
