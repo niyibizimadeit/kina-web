@@ -1,4 +1,5 @@
-import { index, integer, primaryKey, sqliteTable, text } from 'drizzle-orm/sqlite-core'
+import { sql } from 'drizzle-orm'
+import { index, integer, primaryKey, sqliteTable, text, uniqueIndex } from 'drizzle-orm/sqlite-core'
 
 /** Every limit, switch and timer in instructions.md, read by the whole app (admin edits these). */
 export const settings = sqliteTable('settings', {
@@ -44,3 +45,38 @@ export const playerDays = sqliteTable(
     index('player_days_player_idx').on(t.playerId),
   ],
 )
+
+/** Every player, guest or signed in. Guests get a name to show but do not own it. */
+export const players = sqliteTable(
+  'players',
+  {
+    id: text('id').primaryKey(),
+    nickname: text('nickname').notNull(),
+    /** true only once a signed-in player has claimed the name; unique when owned. */
+    nicknameOwned: integer('nickname_owned', { mode: 'boolean' }).notNull().default(false),
+    /** Google's fixed account id. Never an email. */
+    googleSub: text('google_sub').unique(),
+    character: text('character'),
+    cardBack: text('card_back'),
+    locale: text('locale').notNull().default('en'),
+    theme: text('theme'),
+    isPublic: integer('is_public', { mode: 'boolean' }).notNull().default(false),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+    lastSeen: integer('last_seen', { mode: 'timestamp_ms' }).notNull(),
+    banned: integer('banned', { mode: 'boolean' }).notNull().default(false),
+  },
+  (t) => [
+    uniqueIndex('players_nickname_owned_unique')
+      .on(sql`lower(${t.nickname})`)
+      .where(sql`${t.nicknameOwned} = 1`),
+  ],
+)
+
+/** One session per device. Only a hash of the cookie token is stored. */
+export const sessions = sqliteTable('sessions', {
+  tokenHash: text('token_hash').primaryKey(),
+  playerId: text('player_id')
+    .notNull()
+    .references(() => players.id, { onDelete: 'cascade' }),
+  expiresAt: integer('expires_at', { mode: 'timestamp_ms' }).notNull(),
+})

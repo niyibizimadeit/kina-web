@@ -14,9 +14,9 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 - [x] Shareable posts
 - [x] Every player screen and post in Kinyarwanda, as a draft
 - [x] Correct the Kinyarwanda in `design/i18n/rw.json`, or name someone who will
-- [ ] **[ME]** Register kina.rw
+- [x] **[ME]** Register kina.rw
 - [ ] **[ME]** Check with your registrar that princeuncoded.rw is paid for and active
-- [ ] **[ME]** Create a Cloudflare account with two-step login
+- [x] **[ME]** Create a Cloudflare account with two-step login
 - [ ] **[ME]** Create a private GitHub repo called `kina-web` and add these files, with the design page inside `design/`
 - [ ] **[ME]** Send screen corrections
 - [ ] **[ME]** Name who writes the trivia questions and who checks them
@@ -41,7 +41,7 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 
 ## Phase 2: Trivia
 
-- [ ] Guest player and session
+- [x] Guest player and session
 - [ ] Write 150 questions in both languages with sources, each checked by a second person
 - [ ] Daily set, timer, answers checked on the server
 - [ ] Question, result and home screens, phone and computer

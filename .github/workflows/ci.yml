@@ -24,6 +24,8 @@ jobs:
       - run: npm run build
       - run: npm run typecheck
       - run: npm test
+      # The local D1 database the dev server reads (cf dev keeps it in .cloudflare/state).
+      - run: npm run db:migrate
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v7
