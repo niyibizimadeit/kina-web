@@ -23,10 +23,17 @@ export function SocialLinks({ touch = false, className }: { touch?: boolean; cla
 }
 
 /** X, TikTok, Instagram and @princeuncoded; 13 px, muted. */
-export function SocialLine({ className }: { className?: string }) {
+export function SocialLine({
+  className,
+  variant = 'default',
+}: {
+  className?: string
+  variant?: 'default' | 'onBlue'
+}) {
+  const tone = variant === 'onBlue' ? 'text-white/85' : 'text-muted'
   return (
     <div
-      className={`flex flex-wrap items-center justify-center gap-x-3.5 text-[13px] font-semibold text-muted ${className ?? ''}`}
+      className={`flex flex-wrap items-center justify-center gap-x-3.5 text-[13px] font-semibold ${tone} ${className ?? ''}`}
     >
       <SocialLinks touch />
       <span className="inline-flex min-h-11 items-center">@princeuncoded</span>

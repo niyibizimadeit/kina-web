@@ -87,7 +87,7 @@ test('first visit asks the server once for the language', async ({ browser }) =>
     calls++
     await route.fulfill({ json: { locale: 'rw' } })
   })
-  await page.goto('/')
+  await page.goto('/kit')
   await expect(page.locator('html')).toHaveAttribute('lang', 'rw')
   await expect(page.getByTestId('kit-main-button')).toContainText('Tsinda Kevin')
   expect(calls).toBe(1)
@@ -99,7 +99,7 @@ test('a live first visit resolves a language and the server stores it', async ({
   // that the page and the stored cookie agree, not a fixed language.
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'en-US' })
   const page = await context.newPage()
-  await page.goto('/')
+  await page.goto('/kit')
   await expect(page.getByTestId('kit')).toBeVisible()
   const lang = await page.locator('html').getAttribute('lang')
   expect(['rw', 'en']).toContain(lang)

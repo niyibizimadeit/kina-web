@@ -44,8 +44,8 @@ Work from top to bottom. A phase is finished only when its check passes. **[YOU]
 - [x] Guest player and session
 - [ ] Write 150 questions in both languages with sources, each checked by a second person
 - [x] Daily set, timer, answers checked on the server
-- [ ] Question, result and home screens, phone and computer
-- [ ] Keyboard control on a computer
+- [x] Question, result and home screens, phone and computer
+- [x] Keyboard control on a computer
 - [ ] Nickname after the first game, with the banned-word list
 - [ ] Challenge link and ghost duel
 - [ ] "Beat my score" poster, made on the player's device

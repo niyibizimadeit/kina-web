@@ -21,7 +21,7 @@ test.describe('guest player and session', () => {
   test('the app creates the guest on boot and keeps the same player afterwards', async ({ browser }) => {
     const context = await browser.newContext()
     const page = await context.newPage()
-    await page.goto('/')
+    await page.goto('/kit')
     await expect(page.getByTestId('kit')).toBeVisible()
     // The app asks /api/me on boot; wait for its cookie.
     await expect

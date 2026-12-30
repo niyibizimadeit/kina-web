@@ -52,7 +52,7 @@ export async function openKit(browser: Browser, opts: OpenOptions): Promise<Open
   page.on('console', (msg) => {
     if (msg.type() === 'error') errors.push(`console: ${msg.text()}`)
   })
-  await page.goto('/')
+  await page.goto('/kit')
   await page.evaluate(() => document.fonts.ready)
   await expect(page.getByTestId('kit')).toBeVisible()
   return { context, page, requests, errors }

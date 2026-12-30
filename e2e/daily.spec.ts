@@ -64,13 +64,22 @@ test.describe('the daily trivia run', () => {
       expect(body.correct).toBe(i < 8)
       if (i < 9) {
         expect(body.finished).toBe(false)
-        expect(body.question.index).toBe(i + 1)
-        question = body.question
+        // Between questions: the reveal shows first; the next question starts on /next.
+        const nextRes = await context.request.post(`${BASE_URL}/api/daily/next`)
+        expect(nextRes.status()).toBe(200)
+        const nextBody = await nextRes.json()
+        expect(nextBody.state).toBe('playing')
+        expect(nextBody.question.index).toBe(i + 1)
+        expect(JSON.stringify(nextBody)).not.toMatch(/"answer"\s*:/)
+        question = nextBody.question
       } else {
         expect(body.finished).toBe(true)
         expect(body.result.score).toBe(8)
         expect(body.result.total).toBe(10)
         expect(body.result.ms).toBeGreaterThan(0)
+        expect(body.result.marks).toHaveLength(10)
+        expect(body.result.marks.slice(0, 8).every(Boolean)).toBe(true)
+        expect(body.result.marks.slice(8).some(Boolean)).toBe(false)
       }
     }
 

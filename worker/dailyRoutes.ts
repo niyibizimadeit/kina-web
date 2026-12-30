@@ -8,6 +8,7 @@ import {
   judgeAnswer,
   kigaliDay,
   parseRunState,
+  resultOf,
   viewQuestion,
   type RunState,
 } from './daily'
@@ -34,21 +35,25 @@ async function getRun(db: Db, playerId: string, day: string): Promise<RunRow | u
     .get()
 }
 
-async function describeRun(db: Db, day: string, row: RunRow) {
+async function describeRun(db: Db, day: string, playerId: string, row: RunRow) {
   const state = parseRunState(row.answers)
   if (state.finishedAt) {
-    return {
-      day,
-      state: 'done' as const,
-      result: { score: row.score, ms: row.ms, total: state.questionIds.length, theme: state.theme },
-    }
+    return { day, state: 'done' as const, result: resultOf(state, row.score, row.ms) }
   }
-  const currentQid = state.current ? state.questionIds[state.current.index] : undefined
+  // Between questions (reveal still on screen) or resuming: the next question starts now.
+  if (!state.current) {
+    state.current = { index: state.items.length, sentAt: Date.now() }
+    await db
+      .update(dailyRuns)
+      .set({ answers: JSON.stringify(state) })
+      .where(and(eq(dailyRuns.playerId, playerId), eq(dailyRuns.day, day)))
+  }
+  const currentQid = state.questionIds[state.current.index]
   const qRow = currentQid
     ? await db.select().from(questions).where(eq(questions.id, currentQid)).get()
     : undefined
   if (!qRow) return { day, state: 'broken' as const }
-  return { day, state: 'playing' as const, question: viewQuestion(qRow, state) }
+  return { day, state: 'playing' as const, question: viewQuestion(qRow, state), now: Date.now() }
 }
 
 dailyRoutes.get('/', async (c) => {
@@ -56,7 +61,7 @@ dailyRoutes.get('/', async (c) => {
   const day = kigaliDay(Date.now())
   const row = await getRun(db, c.get('playerId'), day)
   if (!row) return c.json({ day, state: 'idle' })
-  return c.json(await describeRun(db, day, row))
+  return c.json(await describeRun(db, day, c.get('playerId'), row))
 })
 
 dailyRoutes.post('/start', async (c) => {
@@ -65,7 +70,7 @@ dailyRoutes.post('/start', async (c) => {
   const playerId = c.get('playerId')
 
   let row = await getRun(db, playerId, day)
-  if (row) return c.json(await describeRun(db, day, row))
+  if (row) return c.json(await describeRun(db, day, playerId, row))
 
   const set = await ensureDailySet(db, day)
   if (!set) return c.json({ error: 'no_questions' }, 503)
@@ -84,7 +89,7 @@ dailyRoutes.post('/start', async (c) => {
     .onConflictDoNothing()
   row = await getRun(db, playerId, day)
   if (!row) return c.json({ error: 'could_not_start' }, 500)
-  return c.json(await describeRun(db, day, row))
+  return c.json(await describeRun(db, day, playerId, row))
 })
 
 dailyRoutes.post('/answer', async (c) => {
@@ -140,21 +145,12 @@ dailyRoutes.post('/answer', async (c) => {
       ms: judged.ms,
       score,
       finished: true,
-      result: {
-        score,
-        ms: totalMs,
-        total: state.questionIds.length,
-        theme: state.theme,
-        day,
-      },
+      result: resultOf(state, score, totalMs),
     })
   }
 
-  const nextIndex = state.current.index + 1
-  state.current = { index: nextIndex, sentAt: now }
-  const nextQid = state.questionIds[nextIndex] ?? ''
-  const nextRow = await db.select().from(questions).where(eq(questions.id, nextQid)).get()
-  if (!nextRow) return c.json({ error: 'broken_run' }, 500)
+  // Between questions: the reveal shows on the phone; the next 15 s start on /next.
+  state.current = null
   await db
     .update(dailyRuns)
     .set({ answers: JSON.stringify(state), score, ms: totalMs })
@@ -166,6 +162,14 @@ dailyRoutes.post('/answer', async (c) => {
     ms: judged.ms,
     score,
     finished: false,
-    question: viewQuestion(nextRow, state),
   })
+})
+
+dailyRoutes.post('/next', async (c) => {
+  const db = getDb(c.env)
+  const day = kigaliDay(Date.now())
+  const playerId = c.get('playerId')
+  const row = await getRun(db, playerId, day)
+  if (!row) return c.json({ error: 'not_started' }, 409)
+  return c.json(await describeRun(db, day, playerId, row))
 })

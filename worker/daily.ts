@@ -152,3 +152,14 @@ export async function ensureDailySet(
   if (!row) return null
   return { theme: row.theme, questionIds: JSON.parse(row.questionIds) as string[] }
 }
+
+/** The public result of a finished run. */
+export function resultOf(state: RunState, score: number, ms: number) {
+  return {
+    score,
+    ms,
+    total: state.questionIds.length,
+    theme: state.theme,
+    marks: state.items.map((i) => i.correct),
+  }
+}
