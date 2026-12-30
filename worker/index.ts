@@ -1,5 +1,6 @@
 import { Hono } from 'hono'
 import { adminRoutes } from './adminRoutes'
+import { dailyRoutes } from './dailyRoutes'
 import { ensureGuestSession } from './session'
 import {
   LOCALE_COOKIE,
@@ -39,5 +40,6 @@ app.get('/api/me', async (c) => {
 })
 
 app.route('/api/admin', adminRoutes)
+app.route('/api/daily', dailyRoutes)
 
 export default app

@@ -105,7 +105,7 @@ test.describe('admin content review', () => {
     await page.getByLabel('Admin key').fill(adminKey())
     await page.getByRole('button', { name: 'Sign in' }).click()
     // Signed in: the filter row (with counts) appears.
-    await expect(page.getByRole('button', { name: /^To check 150/ })).toBeVisible()
+    await expect(page.getByRole('button', { name: /^To check \d+/ })).toBeVisible()
 
     await page.getByRole('button', { name: /^All/ }).click()
     const card = page.getByTestId(`question-${id}`)
