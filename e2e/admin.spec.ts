@@ -119,4 +119,61 @@ test.describe('admin content review', () => {
     await expect(card.getByTestId('status-badge')).toContainText('To check')
     await context.close()
   })
+  test('bulk approve: approves many at once and reports unknown ids', async ({ browser }) => {
+    const context = await browser.newContext()
+    await context.request.post(`${BASE_URL}/api/admin/login`, { data: { key: adminKey() } })
+    const ids = ['rw-geo-04', 'rw-geo-05']
+    await context.request.post(`${BASE_URL}/api/admin/questions/bulk-status`, { data: { ids, status: 'draft' } })
+
+    const res = await context.request.post(`${BASE_URL}/api/admin/questions/bulk-status`, {
+      data: { ids, status: 'approved' },
+    })
+    const body = await res.json()
+    expect(body.changed).toBe(2)
+    expect(body.skipped).toEqual([])
+    const list = await (await context.request.get(`${BASE_URL}/api/admin/questions`)).json()
+    for (const id of ids) {
+      expect(list.questions.find((q: { id: string }) => q.id === id).status).toBe('approved')
+    }
+
+    const mixed = await (
+      await context.request.post(`${BASE_URL}/api/admin/questions/bulk-status`, {
+        data: { ids: [ids[0], 'no-such-question'], status: 'draft' },
+      })
+    ).json()
+    expect(mixed.changed).toBe(1)
+    expect(mixed.skipped[0].id).toBe('no-such-question')
+
+    // leave both as drafts so the suite can run again
+    await context.request.post(`${BASE_URL}/api/admin/questions/bulk-status`, { data: { ids, status: 'draft' } })
+    await context.close()
+  })
+
+  test('the admin page bulk approves selected questions through the UI', async ({ browser }) => {
+    const ids = ['rw-geo-06', 'rw-geo-07']
+    const prep = await browser.newContext()
+    await prep.request.post(`${BASE_URL}/api/admin/login`, { data: { key: adminKey() } })
+    await prep.request.post(`${BASE_URL}/api/admin/questions/bulk-status`, { data: { ids, status: 'draft' } })
+    await prep.close()
+
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 } })
+    const page = await context.newPage()
+    await page.goto('/admin')
+    await page.getByLabel('Admin key').fill(adminKey())
+    await page.getByRole('button', { name: 'Sign in' }).click()
+    await expect(page.getByRole('button', { name: /^All/ })).toBeVisible()
+    await page.getByRole('button', { name: /^All/ }).click()
+
+    await page.getByTestId(`select-${ids[0]}`).check()
+    await page.getByTestId(`select-${ids[1]}`).check()
+    await page.getByRole('button', { name: 'Approve selected (2)' }).click()
+    await expect(page.getByTestId(`question-${ids[0]}`).getByTestId('status-badge')).toContainText('Approved')
+    await expect(page.getByTestId(`question-${ids[1]}`).getByTestId('status-badge')).toContainText('Approved')
+
+    await page.getByTestId(`select-${ids[0]}`).check()
+    await page.getByTestId(`select-${ids[1]}`).check()
+    await page.getByRole('button', { name: 'Send to draft selected (2)' }).click()
+    await expect(page.getByTestId(`question-${ids[0]}`).getByTestId('status-badge')).toContainText('To check')
+    await context.close()
+  })
 })

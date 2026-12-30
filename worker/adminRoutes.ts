@@ -84,6 +84,45 @@ adminRoutes.use('*', async (c, next) => {
   await next()
 })
 
+adminRoutes.post('/questions/bulk-status', async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { ids?: unknown; status?: unknown; note?: unknown } | null
+  const rawIds = body?.ids
+  const ids = Array.isArray(rawIds) ? rawIds.filter((v): v is string => typeof v === 'string') : []
+  const status = body?.status
+  if (ids.length === 0 || ids.length > 200) return c.json({ error: 'bad_ids' }, 400)
+  if (!isStatus(status)) return c.json({ error: 'bad_status' }, 400)
+  const note = typeof body?.note === 'string' && body.note.trim() ? body.note.trim() : null
+
+  const db = getDb(c.env)
+  const now = new Date()
+  const skipped: { id: string; problems: string[] }[] = []
+  let changed = 0
+  for (const id of ids) {
+    const row = await db.select().from(questions).where(eq(questions.id, id)).get()
+    if (!row) {
+      skipped.push({ id, problems: ['not found'] })
+      continue
+    }
+    if (status === 'approved') {
+      const problems = validateQuestionContent(contentOf(row))
+      if (problems.length > 0) {
+        skipped.push({ id, problems })
+        continue
+      }
+    }
+    await db
+      .update(questions)
+      .set(
+        status === 'draft'
+          ? { status, checkedBy: null, checkedAt: null, reviewNote: null, updatedAt: now }
+          : { status, checkedBy: 'owner', checkedAt: now, reviewNote: note, updatedAt: now },
+      )
+      .where(eq(questions.id, id))
+    changed += 1
+  }
+  return c.json({ changed, skipped })
+})
+
 adminRoutes.get('/questions', async (c) => {
   const db = getDb(c.env)
   const rows = await db.select().from(questions).orderBy(questions.theme, questions.id).all()

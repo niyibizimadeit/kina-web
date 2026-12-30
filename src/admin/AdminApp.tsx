@@ -62,9 +62,7 @@ function OptionsBlock({ options, answer }: { options: string[]; answer: number }
           <li
             key={letter}
             className={`flex items-center gap-2 rounded-xl px-3 py-1.5 text-[15px] font-semibold ${
-              correct
-                ? 'bg-tint text-accent-text shadow-[0_0_0_2px_#E9B949]'
-                : 'border border-line'
+              correct ? 'bg-tint text-accent-text shadow-[0_0_0_2px_#E9B949]' : 'border border-line'
             }`}
           >
             <span className="w-5 font-extrabold">{letter}.</span>
@@ -91,7 +89,17 @@ function StatusBadge({ status }: { status: Status }) {
   return <span className={`rounded-full px-2 py-0.5 ${styles[status]}`}>{label}</span>
 }
 
-function QuestionCard({ q, onChanged }: { q: AdminQuestion; onChanged: () => void }) {
+function QuestionCard({
+  q,
+  onChanged,
+  selected,
+  onSelect,
+}: {
+  q: AdminQuestion
+  onChanged: () => void
+  selected: boolean
+  onSelect: (selected: boolean) => void
+}) {
   const [editing, setEditing] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -164,8 +172,19 @@ function QuestionCard({ q, onChanged }: { q: AdminQuestion; onChanged: () => voi
   }
 
   return (
-    <article data-testid={`question-${q.id}`} className="rounded-tile border border-line bg-surface p-4">
+    <article
+      data-testid={`question-${q.id}`}
+      className={`rounded-tile border p-4 ${selected ? 'border-blue shadow-[0_0_0_2px_var(--color-blue)]' : 'border-line'} bg-surface`}
+    >
       <header className="flex flex-wrap items-center gap-2 text-[13px] font-bold">
+        <input
+          type="checkbox"
+          data-testid={`select-${q.id}`}
+          aria-label={`Select ${q.id}`}
+          checked={selected}
+          onChange={(e) => onSelect(e.target.checked)}
+          className="accent-blue size-5"
+        />
         <span className="text-muted">{q.id}</span>
         <span className="bg-tint text-accent-text rounded-full px-2 py-0.5">{q.theme.replaceAll('_', ' ')}</span>
         <span className="rounded-full border border-line px-2 py-0.5">{q.difficulty}</span>
@@ -270,9 +289,7 @@ function QuestionCard({ q, onChanged }: { q: AdminQuestion; onChanged: () => voi
               <OptionsBlock options={q.optionsRw} answer={q.answer} />
             </div>
           </div>
-          {q.reviewNote ? (
-            <p className="mt-2 text-[13px] font-semibold text-muted">Note: {q.reviewNote}</p>
-          ) : null}
+          {q.reviewNote ? <p className="mt-2 text-[13px] font-semibold text-muted">Note: {q.reviewNote}</p> : null}
           <div className="mt-4 flex flex-wrap items-center gap-2">
             {q.status !== 'approved' ? (
               <MainButton data-testid={`approve-${q.id}`} block={false} disabled={busy} onClick={() => void setStatus('approved')}>
@@ -369,6 +386,9 @@ export default function AdminApp() {
   const [questions, setQuestions] = useState<AdminQuestion[]>([])
   const [counts, setCounts] = useState<Counts>({ draft: 0, approved: 0, rejected: 0 })
   const [filter, setFilter] = useState<Filter>('draft')
+  const [selected, setSelected] = useState<Set<string>>(new Set())
+  const [bulkBusy, setBulkBusy] = useState(false)
+  const [bulkMsg, setBulkMsg] = useState<string | null>(null)
 
   const load = useCallback(async () => {
     const res = await fetch('/api/admin/questions')
@@ -379,6 +399,7 @@ export default function AdminApp() {
     const data = (await res.json()) as { questions: AdminQuestion[]; counts: Counts }
     setQuestions(data.questions)
     setCounts(data.counts)
+    setSelected((prev) => new Set([...prev].filter((id) => data.questions.some((q) => q.id === id))))
     setAuthed(true)
   }, [])
 
@@ -397,10 +418,54 @@ export default function AdminApp() {
     [questions, filter],
   )
 
+  const toggleSelect = useCallback((id: string, on: boolean) => {
+    setSelected((prev) => {
+      const next = new Set(prev)
+      if (on) next.add(id)
+      else next.delete(id)
+      return next
+    })
+  }, [])
+
+  const selectAllShown = () => setSelected(new Set(visible.map((q) => q.id)))
+  const allShownSelected = visible.length > 0 && visible.every((q) => selected.has(q.id))
+
+  const bulk = async (status: 'approved' | 'draft') => {
+    setBulkBusy(true)
+    setBulkMsg(null)
+    try {
+      const res = await fetch('/api/admin/questions/bulk-status', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ ids: [...selected], status }),
+      })
+      const data = (await res.json()) as {
+        changed?: number
+        skipped?: { id: string; problems: string[] }[]
+        error?: string
+      }
+      if (!res.ok) {
+        setBulkMsg(data.error ?? 'Failed')
+      } else {
+        const skipped = data.skipped ?? []
+        setBulkMsg(
+          `${status === 'approved' ? 'Approved' : 'Sent to draft'}: ${data.changed ?? 0}` +
+            (skipped.length > 0 ? ` · skipped ${skipped.length} (${skipped.map((s) => s.id).join(', ')})` : ''),
+        )
+        setSelected(new Set())
+        await load()
+      }
+    } catch {
+      setBulkMsg('Network error')
+    }
+    setBulkBusy(false)
+  }
+
   const signOut = async () => {
     await fetch('/api/admin/logout', { method: 'POST' })
     setAuthed(false)
     setQuestions([])
+    setSelected(new Set())
   }
 
   return (
@@ -415,7 +480,11 @@ export default function AdminApp() {
                 <button
                   key={f}
                   type="button"
-                  onClick={() => setFilter(f)}
+                  onClick={() => {
+                    setFilter(f)
+                    setSelected(new Set())
+                    setBulkMsg(null)
+                  }}
                   aria-pressed={filter === f}
                   className={`min-h-11 rounded-full px-3 text-sm font-extrabold ${
                     filter === f ? 'bg-blue text-white' : 'bg-surface border border-line text-muted'
@@ -434,13 +503,51 @@ export default function AdminApp() {
         ) : authed === false ? (
           <Login onDone={() => void load()} />
         ) : (
-          <main className="mt-6 flex flex-col gap-3">
-            {visible.length === 0 ? (
-              <p className="mt-10 text-sm font-semibold text-muted">Nothing here.</p>
-            ) : (
-              visible.map((q) => <QuestionCard key={q.id} q={q} onChanged={() => void load()} />)
-            )}
-          </main>
+          <>
+            <div className="mt-5 flex flex-wrap items-center gap-3" data-testid="bulk-bar">
+              <label className="flex items-center gap-2 text-sm font-bold">
+                <input
+                  type="checkbox"
+                  data-testid="select-all"
+                  className="accent-blue size-5"
+                  checked={allShownSelected}
+                  disabled={visible.length === 0}
+                  onChange={(e) => (e.target.checked ? selectAllShown() : setSelected(new Set()))}
+                />
+                Select all {visible.length} shown
+              </label>
+              {selected.size > 0 ? (
+                <>
+                  <MainButton block={false} disabled={bulkBusy} onClick={() => void bulk('approved')}>
+                    Approve selected ({selected.size})
+                  </MainButton>
+                  <SecondButton block={false} disabled={bulkBusy} onClick={() => void bulk('draft')}>
+                    Send to draft selected ({selected.size})
+                  </SecondButton>
+                  <TextButton disabled={bulkBusy} onClick={() => setSelected(new Set())}>
+                    Clear
+                  </TextButton>
+                </>
+              ) : null}
+              {bulkMsg ? <span className="text-sm font-bold text-muted">{bulkMsg}</span> : null}
+            </div>
+
+            <main className="mt-4 flex flex-col gap-3">
+              {visible.length === 0 ? (
+                <p className="mt-10 text-sm font-semibold text-muted">Nothing here.</p>
+              ) : (
+                visible.map((q) => (
+                  <QuestionCard
+                    key={q.id}
+                    q={q}
+                    onChanged={() => void load()}
+                    selected={selected.has(q.id)}
+                    onSelect={(on) => toggleSelect(q.id, on)}
+                  />
+                ))
+              )}
+            </main>
+          </>
         )}
       </div>
     </div>
