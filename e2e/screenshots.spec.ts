@@ -21,6 +21,23 @@ test('screenshots: phone, tablet and computer, light and dark, rw and en', async
         })
         const label = `${vp.name} ${theme} ${lang}`
 
+        // Deterministic captures: load every card image (they are lazy) and all fonts before shooting.
+        await page.evaluate(async () => {
+          const images = [...document.images]
+          for (const img of images) img.loading = 'eager'
+          await Promise.all(
+            images.map((img) =>
+              img.complete
+                ? Promise.resolve()
+                : new Promise<void>((resolve) => {
+                    img.addEventListener('load', () => resolve(), { once: true })
+                    img.addEventListener('error', () => resolve(), { once: true })
+                  }),
+            ),
+          )
+          await document.fonts.ready
+        })
+
         // No horizontal overflow, including at 360 px.
         const overflow = await page.evaluate(
           () => document.documentElement.scrollWidth - window.innerWidth,
